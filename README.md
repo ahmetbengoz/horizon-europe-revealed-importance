@@ -1,153 +1,78 @@
-# Learning Outcome-Conditioned Proxy-Importance Profiles from Policy Data: A Decision-Support Framework for Horizon Europe
+# Horizon Europe funding-instrument differentiation
 
-This repository provides the reproducibility pipeline for the paper:
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![CORDIS data](https://img.shields.io/badge/data-CORDIS-003399.svg)](https://cordis.europa.eu/projects)
 
-**Ahmet Bengoz, "Learning Outcome-Conditioned Proxy-Importance Profiles from Policy Data: A Decision-Support Framework for Horizon Europe"**
+Reproducibility package for **“Measuring funding-instrument differentiation through observable project portfolios: Evidence from Horizon Europe.”**
 
-## Overview
+The study asks a deliberately descriptive research-evaluation question: **How strongly and consistently do Horizon Europe instrument families differ in the observable portfolios of funded projects?** It compares MSCA, ERC, RIA, CSA, IA and EIC using project scale, collaboration structure, organisation mix, thematic breadth and text-structure features.
 
-The study develops a reproducible decision-support framework for learning **outcome-conditioned proxy-importance profiles** from public Horizon Europe funded-project data.
+## What the analysis does — and does not do
 
-The repository implements the full empirical workflow:
-- data audit
-- proxy construction
-- diagnostics
-- transformed profile generation
-- model comparison
-- ablation and effect-size analysis
-- downstream ranking demonstration
+The package measures portfolio differentiation among funded projects. It does **not** recover evaluator preferences or official weights, rank proposals, evaluate applicant quality, or estimate causal programme effects. Rejected applications and evaluator scores are not available in CORDIS, so those claims would not be identified.
 
-## Important interpretation note
+Direct target encodings and near-identifiers are excluded from predictors: funding scheme, call identifiers, topic codes, legal basis, project identifier, acronym, title and status. Start year is used only to define validation cohorts.
 
-This repository implements **proxy-profile inference** from public funded-project metadata.
+## Frozen study design
 
-It does **not** claim to recover:
-- official evaluator weights
-- full latent preference structures
-- confidential evaluation rules used by the funding authority
+| Element | Specification |
+|---|---|
+| Official snapshot | CORDIS Horizon Europe CSV archive served 6 August 2026 |
+| Raw project records | 23,451 unique projects |
+| Mapped instrument-family records | 23,370 |
+| Primary cohort | 17,866 projects starting in 2021–2025 |
+| Provisional sensitivity cohort | 5,504 projects starting in 2026–2027 |
+| Target families | MSCA, ERC, RIA, CSA, IA, EIC |
+| Main validation | train 2021–2024; test 2025 |
+| Random seed | 20260811 |
 
-The outputs should be interpreted as **policy-outcome-conditioned proxy-importance profiles**.
+## Reproduce
 
-## Data source
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python run_all.py
+```
 
-The empirical analysis is based on the public CORDIS dataset for Horizon Europe projects (2021–2027), available through the European Union open data portal.
+To use an existing extracted snapshot:
 
-Raw dataset file expected by the scripts:
+```bash
+python run_all.py --skip-download --raw-dir /path/to/extracted/cordis
+```
 
-`data/cordis_he_projects.csv`
+The full workflow can take several minutes. Raw and processed row-level data are ignored by Git; derived diagnostics, tables and figures are versioned.
 
-## Empirical sample used in the study
+## Workflow
 
-- Raw audited dataset: **18,374** project records
-- Valid profile-analysis sample: **17,917** project records
+1. `scripts/00_download_data.py` downloads and records the official archive.
+2. `scripts/01_build_dataset.py` repairs malformed rows deterministically, maps instrument families, constructs features and writes the role/leakage audit.
+3. `scripts/02_statistical_analysis.py` creates portfolio summaries, effect sizes, PERMANOVA and PCA diagnostics.
+4. `scripts/03_model_analysis.py` compares classifiers, performs forward-time validation, evaluates calibration, and estimates grouped importance and ablation effects.
+5. `scripts/04_robustness.py` runs exclusion, missingness, outlier, alternative-feature and temporal checks.
 
-## Repository structure
+## Key frozen results
+
+- Multivariate differentiation in the 2021–2025 cohort: PERMANOVA pseudo-*F* = 699.81, *R*² = 0.164, *p* = 0.001 (999 permutations).
+- Forward-time 2025 holdout: histogram gradient boosting macro-F1 = 0.851 and balanced accuracy = 0.849.
+- Collaborative-family subset (RIA/CSA/IA/EIC): macro-F1 = 0.825.
+- Finance/scale provides the largest predictive contribution, but non-financial structure alone retains macro-F1 = 0.733.
+- The provisional 2026–2027 cohort is weaker (macro-F1 = 0.774), appropriately signalling temporal drift and incomplete cohort maturity.
+
+## Repository map
 
 ```text
-horizon-europe-revealed-importance/
-│
-├── data/
-│   └── README.md
-│
-├── manuscript/
-│   └── README.md
-│
-├── outputs/
-│   ├── tables/
-│   └── figures/
-│
-├── scripts/
-│   ├── 01_data_audit.py
-│   ├── 02_proxy_construction.py
-│   ├── 03_proxy_diagnostics.py
-│   ├── 03b_proxy_transform_revision.py
-│   ├── 04_model_comparison.py
-│   ├── 05_ablation_and_importance_fast.py
-│   ├── 05b_effect_size_kruskal.py
-│   └── 06_downstream_demo.py
-│
-├── requirements.txt
-├── LICENSE
-└── README.md
-## Reproducibility pipeline
-Run the scripts in the following order:
+scripts/          reproducible analysis
+outputs/          main derived tables, diagnostics and figures
+notes/            release and deposition notes
+archive/          superseded v2 proxy-profile workflow (provenance only)
+```
 
-01_data_audit.py
-Audits the raw Horizon Europe dataset and checks required fields.
+## Data and licence
 
-02_proxy_construction.py
-Constructs the raw proxy variables and the initial project-level profile dataset.
+The scripts download third-party CORDIS data from the European Commission. Raw data are not redistributed. Code is released under the MIT License; the source dataset remains governed by its own terms.
 
-03_proxy_diagnostics.py
-Produces proxy diagnostics and normalization sensitivity checks.
+## Version history
 
-03b_proxy_transform_revision.py
-Applies the revised transformed profile-generation procedure used in the final study.
-
-04_model_comparison.py
-Compares predictive models using error-based and rank-based metrics.
-
-05_ablation_and_importance_fast.py
-Performs contextual ablation analysis and feature-importance aggregation.
-
-05b_effect_size_kruskal.py
-Computes Kruskal–Wallis statistics and epsilon-squared effect sizes across funding schemes.
-
-06_downstream_demo.py
-Produces the downstream ranking demonstration under equal, learned, and entropy weighting scenarios.
-
-## Main outputs
-# Tables
-outputs/tables/Table_proxy_distribution.xlsx
-outputs/tables/Table_model_comparison.xlsx
-outputs/tables/Table_temporal_holdout.xlsx
-outputs/tables/Table_ablation.xlsx
-outputs/tables/Table_feature_importance.xlsx
-outputs/tables/Table_kruskal_effect_size.xlsx
-outputs/tables/Table_ranking_comparison.xlsx
-outputs/tables/Table_normalization_robustness.xlsx
-outputs/tables/Table_proxy_transform_revision.xlsx
-
-# Figures
-outputs/figures/Figure_proxy_correlation.png
-outputs/figures/Figure_feature_importance.png
-outputs/figures/Figure_rank_shift.png
-
-## Main methodological components
-### The final empirical design includes:
-### proxy diagnostics
-### revised transformation and percentile-based scaling
-### cross-validated model comparison
-### late-period temporal validation
-### ablation analysis
-### feature-importance analysis
-### effect-size analysis across funding schemes
-### downstream ranking comparison
-
-## Software requirements
-
-The required Python packages are listed in:
-
-requirements.txt
-
-Typical dependencies include:
-
-pandas
-numpy
-scikit-learn
-scipy
-matplotlib
-openpyxl
-
-## Data availability
-
-The repository documents the reproducibility pipeline and output structure for the study.
-
-The raw project data are obtained from the public CORDIS Horizon Europe dataset.
-Users should download the raw file and place it in the data/ folder as:
-
-cordis_he_projects.csv
-
-## Citation note
-
-If you use this repository, please cite the associated paper once published.
+`v3.0.0` establishes the funding-instrument differentiation identity. The superseded proxy-profile code and outputs are retained in `archive/v2_proxy_profiles/` for provenance and should not be used to support the new article's claims.

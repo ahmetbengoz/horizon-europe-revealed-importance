@@ -1,0 +1,14 @@
+Variable,Source field,Project attribute,Institutional context,Time variable,Text feature,Leakage risk,Final role
+instrument_family,derived from fundingScheme,No,Institutional context,No,No,Yes,Target; never a predictor
+fundingScheme,project.csv,No,Institutional context,No,No,Yes,Target source; excluded from predictors
+masterCall/subCall/topics,project.csv,No,Institutional context,No,No,Yes,Excluded: call-code leakage
+legalBasis,project.csv/legalBasis.csv,No,Institutional context,No,No,High,Excluded from predictors
+start_year,startDate,Yes,No,Yes,No,Low,Split/stratification variable only
+finance and duration,project.csv,Yes,No,No,No,Low,Predictor family
+collaboration structure,organization.csv,Yes,No,No,No,Low,Predictor family
+organisation composition,organization.csv,Yes,No,No,No,Low,Predictor family
+EuroSciVoc breadth,euroSciVoc.csv,Yes,No,No,Derived annotation,Moderate,Predictor; removed in sensitivity check
+policy-priority trackers,policyPriorities.csv,Yes,No,No,Derived annotation,Moderate,Predictor; removed in sensitivity check
+objective/keyword structure,project.csv,Yes,No,No,Text structure,Low,Predictor; no lexical content used
+id/acronym/title,project.csv,Identifier,No,No,Text,High,Excluded from predictors
+status,project.csv,Post-award state,No,Yes,No,Moderate,Descriptive only

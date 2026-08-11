@@ -1,0 +1,10 @@
+metric,value
+snapshot_date,2026-08-06
+raw_project_rows,23451
+unique_project_ids,23451
+duplicate_project_ids,0
+analytic_rows,23370
+excluded_rare_scheme_rows,81
+project_csv_sha256,5b6c7dd781dd8b1ea6bad3cd8c101a430be408de87b5d83560c47e4aa08c7a11
+long_rows_repaired,193
+short_rows_repaired,0

@@ -1,0 +1,8 @@
+variable,weighted_category_purity_for_target,n_categories,main_model_role,reason
+fundingScheme,1.0,24,excluded,direct target source
+subCall,0.9395378690629012,657,excluded,identifier or institutional code
+masterCall,0.9395378690629012,657,excluded,identifier or institutional code
+topics,0.9999572100984168,2697,excluded,identifier or institutional code
+legalBasis,0.8875481386392812,15,excluded,identifier or institutional code
+id,1.0,23370,excluded,identifier or institutional code
+acronym,0.9545571245186136,21731,excluded,identifier or institutional code
