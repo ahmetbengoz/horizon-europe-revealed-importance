@@ -1,0 +1,8 @@
+metric,value
+organisation rows,113476
+duplicate project-organisation pairs,255
+conflicting activity types,0
+conflicting countries,0
+missing active-field rows (not interpreted),113476
+participation marked ended rows,3236
+missing endOfParticipation rows,0

@@ -1,0 +1,277 @@
+family,field,total_projects_n,classified_n,fractional_share,fractional_share_pct
+CSA,agricultural sciences/[unspecified second-level field],1452,756,0.0006613756614,0.06613756614
+CSA,agricultural sciences/agricultural biotechnology,1452,756,0.0006613756614,0.06613756614
+CSA,"agricultural sciences/agriculture, forestry, and fisheries",1452,756,0.05643738977,5.643738977
+CSA,agricultural sciences/animal and dairy science,1452,756,0.01047178131,1.047178131
+CSA,agricultural sciences/other agricultural sciences,1452,756,0,0
+CSA,agricultural sciences/veterinary sciences,1452,756,0,0
+CSA,engineering and technology/chemical engineering,1452,756,0.001212522046,0.1212522046
+CSA,engineering and technology/civil engineering,1452,756,0.006283068783,0.6283068783
+CSA,"engineering and technology/electrical engineering, electronic engineering, information engineering",1452,756,0.03365667255,3.365667255
+CSA,engineering and technology/environmental biotechnology,1452,756,0.001212522046,0.1212522046
+CSA,engineering and technology/environmental engineering,1452,756,0.06933421517,6.933421517
+CSA,engineering and technology/industrial biotechnology,1452,756,0.01080246914,1.080246914
+CSA,engineering and technology/materials engineering,1452,756,0.01436654909,1.436654909
+CSA,engineering and technology/mechanical engineering,1452,756,0.01521164021,1.521164021
+CSA,engineering and technology/medical engineering,1452,756,0.00176366843,0.176366843
+CSA,engineering and technology/nanotechnology,1452,756,0.006209582598,0.6209582598
+CSA,engineering and technology/other engineering and technologies,1452,756,0.005842151675,0.5842151675
+CSA,humanities/[unspecified second-level field],1452,756,0,0
+CSA,humanities/arts,1452,756,0.009038800705,0.9038800705
+CSA,humanities/history and archaeology,1452,756,0.009920634921,0.9920634921
+CSA,humanities/languages and literature,1452,756,0.004850088183,0.4850088183
+CSA,humanities/other humanities,1452,756,0.001543209877,0.1543209877
+CSA,"humanities/philosophy, ethics and religion",1452,756,0.004850088183,0.4850088183
+CSA,medical and health sciences/[unspecified second-level field],1452,756,0,0
+CSA,medical and health sciences/basic medicine,1452,756,0.03406084656,3.406084656
+CSA,medical and health sciences/clinical medicine,1452,756,0.04491843034,4.491843034
+CSA,medical and health sciences/health sciences,1452,756,0.03902116402,3.902116402
+CSA,medical and health sciences/medical biotechnology,1452,756,0.01085758377,1.085758377
+CSA,medical and health sciences/other medical sciences,1452,756,0,0
+CSA,natural sciences/[unspecified second-level field],1452,756,0,0
+CSA,natural sciences/biological sciences,1452,756,0.1063712522,10.63712522
+CSA,natural sciences/chemical sciences,1452,756,0.02226631393,2.226631393
+CSA,natural sciences/computer and information sciences,1452,756,0.08487654321,8.487654321
+CSA,natural sciences/earth and related environmental sciences,1452,756,0.03802910053,3.802910053
+CSA,natural sciences/mathematics,1452,756,0.001543209877,0.1543209877
+CSA,natural sciences/physical sciences,1452,756,0.03957231041,3.957231041
+CSA,social sciences/[unspecified second-level field],1452,756,0,0
+CSA,social sciences/economics and business,1452,756,0.1516571135,15.16571135
+CSA,social sciences/educational sciences,1452,756,0.01276822457,1.276822457
+CSA,social sciences/law,1452,756,0.008377425044,0.8377425044
+CSA,social sciences/media and communications,1452,756,0.0005511463845,0.05511463845
+CSA,social sciences/other social sciences,1452,756,0.004850088183,0.4850088183
+CSA,social sciences/political sciences,1452,756,0.03973765432,3.973765432
+CSA,social sciences/psychology,1452,756,0.002865961199,0.2865961199
+CSA,social sciences/social geography,1452,756,0.002204585538,0.2204585538
+CSA,social sciences/sociology,1452,756,0.09114124045,9.114124045
+EIC,agricultural sciences/[unspecified second-level field],1261,1119,0,0
+EIC,agricultural sciences/agricultural biotechnology,1261,1119,0.00126601132,0.126601132
+EIC,"agricultural sciences/agriculture, forestry, and fisheries",1261,1119,0.0232722669,2.32722669
+EIC,agricultural sciences/animal and dairy science,1261,1119,0.00264372952,0.264372952
+EIC,agricultural sciences/other agricultural sciences,1261,1119,0.0002234137623,0.02234137623
+EIC,agricultural sciences/veterinary sciences,1261,1119,0,0
+EIC,engineering and technology/chemical engineering,1261,1119,0.00491510277,0.491510277
+EIC,engineering and technology/civil engineering,1261,1119,0.002010723861,0.2010723861
+EIC,"engineering and technology/electrical engineering, electronic engineering, information engineering",1261,1119,0.09996524675,9.996524675
+EIC,engineering and technology/environmental biotechnology,1261,1119,0.00491510277,0.491510277
+EIC,engineering and technology/environmental engineering,1261,1119,0.05585344057,5.585344057
+EIC,engineering and technology/industrial biotechnology,1261,1119,0.01325588323,1.325588323
+EIC,engineering and technology/materials engineering,1261,1119,0.03623026512,3.623026512
+EIC,engineering and technology/mechanical engineering,1261,1119,0.03879952338,3.879952338
+EIC,engineering and technology/medical engineering,1261,1119,0.005287459041,0.5287459041
+EIC,engineering and technology/nanotechnology,1261,1119,0.02020653361,2.020653361
+EIC,engineering and technology/other engineering and technologies,1261,1119,0.005200575911,0.5200575911
+EIC,humanities/[unspecified second-level field],1261,1119,0,0
+EIC,humanities/arts,1261,1119,0.002085195115,0.2085195115
+EIC,humanities/history and archaeology,1261,1119,0.003127792672,0.3127792672
+EIC,humanities/languages and literature,1261,1119,0,0
+EIC,humanities/other humanities,1261,1119,0,0
+EIC,"humanities/philosophy, ethics and religion",1261,1119,0.0005957700328,0.05957700328
+EIC,medical and health sciences/[unspecified second-level field],1261,1119,0,0
+EIC,medical and health sciences/basic medicine,1261,1119,0.08147155198,8.147155198
+EIC,medical and health sciences/clinical medicine,1261,1119,0.1120792374,11.20792374
+EIC,medical and health sciences/health sciences,1261,1119,0.0172028597,1.72028597
+EIC,medical and health sciences/medical biotechnology,1261,1119,0.03291629431,3.291629431
+EIC,medical and health sciences/other medical sciences,1261,1119,0,0
+EIC,natural sciences/[unspecified second-level field],1261,1119,0,0
+EIC,natural sciences/biological sciences,1261,1119,0.08772713732,8.772713732
+EIC,natural sciences/chemical sciences,1261,1119,0.06688759805,6.688759805
+EIC,natural sciences/computer and information sciences,1261,1119,0.09102869626,9.102869626
+EIC,natural sciences/earth and related environmental sciences,1261,1119,0.01381441763,1.381441763
+EIC,natural sciences/mathematics,1261,1119,0.007397477907,0.7397477907
+EIC,natural sciences/physical sciences,1261,1119,0.09351107139,9.351107139
+EIC,social sciences/[unspecified second-level field],1261,1119,0.0005957700328,0.05957700328
+EIC,social sciences/economics and business,1261,1119,0.03150134048,3.150134048
+EIC,social sciences/educational sciences,1261,1119,0.0004468275246,0.04468275246
+EIC,social sciences/law,1261,1119,0.002383080131,0.2383080131
+EIC,social sciences/media and communications,1261,1119,0,0
+EIC,social sciences/other social sciences,1261,1119,0,0
+EIC,social sciences/political sciences,1261,1119,0.01027703307,1.027703307
+EIC,social sciences/psychology,1261,1119,0.0009681263032,0.09681263032
+EIC,social sciences/social geography,1261,1119,0.004840631516,0.4840631516
+EIC,social sciences/sociology,1261,1119,0.02509681263,2.509681263
+ERC,agricultural sciences/[unspecified second-level field],4992,4488,0,0
+ERC,agricultural sciences/agricultural biotechnology,4992,4488,0.0002599524658,0.02599524658
+ERC,"agricultural sciences/agriculture, forestry, and fisheries",4992,4488,0.01722927807,1.722927807
+ERC,agricultural sciences/animal and dairy science,4992,4488,0.001355466429,0.1355466429
+ERC,agricultural sciences/other agricultural sciences,4992,4488,0,0
+ERC,agricultural sciences/veterinary sciences,4992,4488,2.785204991e-05,0.002785204991
+ERC,engineering and technology/chemical engineering,4992,4488,0.002624282036,0.2624282036
+ERC,engineering and technology/civil engineering,4992,4488,0.00116050208,0.116050208
+ERC,"engineering and technology/electrical engineering, electronic engineering, information engineering",4992,4488,0.03719486532,3.719486532
+ERC,engineering and technology/environmental biotechnology,4992,4488,0.002449123589,0.2449123589
+ERC,engineering and technology/environmental engineering,4992,4488,0.01858660131,1.858660131
+ERC,engineering and technology/industrial biotechnology,4992,4488,0.003933328382,0.3933328382
+ERC,engineering and technology/materials engineering,4992,4488,0.01647912953,1.647912953
+ERC,engineering and technology/mechanical engineering,4992,4488,0.011791939,1.1791939
+ERC,engineering and technology/medical engineering,4992,4488,0.002958506635,0.2958506635
+ERC,engineering and technology/nanotechnology,4992,4488,0.01791505744,1.791505744
+ERC,engineering and technology/other engineering and technologies,4992,4488,0.002791394336,0.2791394336
+ERC,humanities/[unspecified second-level field],4992,4488,0,0
+ERC,humanities/arts,4992,4488,0.006218434343,0.6218434343
+ERC,humanities/history and archaeology,4992,4488,0.03850700634,3.850700634
+ERC,humanities/languages and literature,4992,4488,0.007971875619,0.7971875619
+ERC,humanities/other humanities,4992,4488,0.001504010695,0.1504010695
+ERC,"humanities/philosophy, ethics and religion",4992,4488,0.01372796593,1.372796593
+ERC,medical and health sciences/[unspecified second-level field],4992,4488,0,0
+ERC,medical and health sciences/basic medicine,4992,4488,0.06433514062,6.433514062
+ERC,medical and health sciences/clinical medicine,4992,4488,0.07912581699,7.912581699
+ERC,medical and health sciences/health sciences,4992,4488,0.01875804615,1.875804615
+ERC,medical and health sciences/medical biotechnology,4992,4488,0.01214968311,1.214968311
+ERC,medical and health sciences/other medical sciences,4992,4488,0.0003713606655,0.03713606655
+ERC,natural sciences/[unspecified second-level field],4992,4488,0.0003713606655,0.03713606655
+ERC,natural sciences/biological sciences,4992,4488,0.1816120766,18.16120766
+ERC,natural sciences/chemical sciences,4992,4488,0.05030699148,5.030699148
+ERC,natural sciences/computer and information sciences,4992,4488,0.07532741632,7.532741632
+ERC,natural sciences/earth and related environmental sciences,4992,4488,0.02662160824,2.662160824
+ERC,natural sciences/mathematics,4992,4488,0.03717010794,3.717010794
+ERC,natural sciences/physical sciences,4992,4488,0.1256158398,12.56158398
+ERC,social sciences/[unspecified second-level field],4992,4488,0.0003342245989,0.03342245989
+ERC,social sciences/economics and business,4992,4488,0.01803574965,1.803574965
+ERC,social sciences/educational sciences,4992,4488,0.002215785304,0.2215785304
+ERC,social sciences/law,4992,4488,0.01585400574,1.585400574
+ERC,social sciences/media and communications,4992,4488,0.001522578728,0.1522578728
+ERC,social sciences/other social sciences,4992,4488,0.004377104377,0.4377104377
+ERC,social sciences/political sciences,4992,4488,0.02211143296,2.211143296
+ERC,social sciences/psychology,4992,4488,0.009642998614,0.9642998614
+ERC,social sciences/social geography,4992,4488,0.001992968905,0.1992968905
+ERC,social sciences/sociology,4992,4488,0.04746113092,4.746113092
+IA,agricultural sciences/[unspecified second-level field],1216,1001,0,0
+IA,agricultural sciences/agricultural biotechnology,1216,1001,0.002122877123,0.2122877123
+IA,"agricultural sciences/agriculture, forestry, and fisheries",1216,1001,0.05498667999,5.498667999
+IA,agricultural sciences/animal and dairy science,1216,1001,0.002913752914,0.2913752914
+IA,agricultural sciences/other agricultural sciences,1216,1001,0.0004995004995,0.04995004995
+IA,agricultural sciences/veterinary sciences,1216,1001,0.0004995004995,0.04995004995
+IA,engineering and technology/chemical engineering,1216,1001,0.004245754246,0.4245754246
+IA,engineering and technology/civil engineering,1216,1001,0.01995781996,1.995781996
+IA,"engineering and technology/electrical engineering, electronic engineering, information engineering",1216,1001,0.07682595183,7.682595183
+IA,engineering and technology/environmental biotechnology,1216,1001,0.001748251748,0.1748251748
+IA,engineering and technology/environmental engineering,1216,1001,0.1826146076,18.26146076
+IA,engineering and technology/industrial biotechnology,1216,1001,0.01492118992,1.492118992
+IA,engineering and technology/materials engineering,1216,1001,0.02556332556,2.556332556
+IA,engineering and technology/mechanical engineering,1216,1001,0.04984459984,4.984459984
+IA,engineering and technology/medical engineering,1216,1001,0.0007908757909,0.07908757909
+IA,engineering and technology/nanotechnology,1216,1001,0.002455877456,0.2455877456
+IA,engineering and technology/other engineering and technologies,1216,1001,0.005397380397,0.5397380397
+IA,humanities/[unspecified second-level field],1216,1001,0,0
+IA,humanities/arts,1216,1001,0.005827505828,0.5827505828
+IA,humanities/history and archaeology,1216,1001,0.001498501499,0.1498501499
+IA,humanities/languages and literature,1216,1001,0,0
+IA,humanities/other humanities,1216,1001,0.000999000999,0.0999000999
+IA,"humanities/philosophy, ethics and religion",1216,1001,0.001165501166,0.1165501166
+IA,medical and health sciences/[unspecified second-level field],1216,1001,0,0
+IA,medical and health sciences/basic medicine,1216,1001,0.004773004773,0.4773004773
+IA,medical and health sciences/clinical medicine,1216,1001,0.007936507937,0.7936507937
+IA,medical and health sciences/health sciences,1216,1001,0.0135975136,1.35975136
+IA,medical and health sciences/medical biotechnology,1216,1001,0.001998001998,0.1998001998
+IA,medical and health sciences/other medical sciences,1216,1001,0.001332001332,0.1332001332
+IA,natural sciences/[unspecified second-level field],1216,1001,0,0
+IA,natural sciences/biological sciences,1216,1001,0.04041791542,4.041791542
+IA,natural sciences/chemical sciences,1216,1001,0.0511988012,5.11988012
+IA,natural sciences/computer and information sciences,1216,1001,0.1276778777,12.76778777
+IA,natural sciences/earth and related environmental sciences,1216,1001,0.05506993007,5.506993007
+IA,natural sciences/mathematics,1216,1001,0.001415251415,0.1415251415
+IA,natural sciences/physical sciences,1216,1001,0.02342102342,2.342102342
+IA,social sciences/[unspecified second-level field],1216,1001,0.0009157509158,0.09157509158
+IA,social sciences/economics and business,1216,1001,0.09792984793,9.792984793
+IA,social sciences/educational sciences,1216,1001,0.0004162504163,0.04162504163
+IA,social sciences/law,1216,1001,0.007659007659,0.7659007659
+IA,social sciences/media and communications,1216,1001,0.000111000111,0.0111000111
+IA,social sciences/other social sciences,1216,1001,0,0
+IA,social sciences/political sciences,1216,1001,0.02630702631,2.630702631
+IA,social sciences/psychology,1216,1001,0.002580752581,0.2580752581
+IA,social sciences/social geography,1216,1001,0.02580752581,2.580752581
+IA,social sciences/sociology,1216,1001,0.05455655456,5.455655456
+MSCA,agricultural sciences/[unspecified second-level field],6012,5157,0,0
+MSCA,agricultural sciences/agricultural biotechnology,6012,5157,0.0006463706289,0.06463706289
+MSCA,"agricultural sciences/agriculture, forestry, and fisheries",6012,5157,0.0269762782,2.69762782
+MSCA,agricultural sciences/animal and dairy science,6012,5157,0.002084545278,0.2084545278
+MSCA,agricultural sciences/other agricultural sciences,6012,5157,9.695559434e-05,0.009695559434
+MSCA,agricultural sciences/veterinary sciences,6012,5157,3.231853145e-05,0.003231853145
+MSCA,engineering and technology/chemical engineering,6012,5157,0.002712063431,0.2712063431
+MSCA,engineering and technology/civil engineering,6012,5157,0.005117100812,0.5117100812
+MSCA,"engineering and technology/electrical engineering, electronic engineering, information engineering",6012,5157,0.03546958826,3.546958826
+MSCA,engineering and technology/environmental biotechnology,6012,5157,0.003382672958,0.3382672958
+MSCA,engineering and technology/environmental engineering,6012,5157,0.04189020318,4.189020318
+MSCA,engineering and technology/industrial biotechnology,6012,5157,0.005057850171,0.5057850171
+MSCA,engineering and technology/materials engineering,6012,5157,0.02126559369,2.126559369
+MSCA,engineering and technology/mechanical engineering,6012,5157,0.01064356969,1.064356969
+MSCA,engineering and technology/medical engineering,6012,5157,0.001912179777,0.1912179777
+MSCA,engineering and technology/nanotechnology,6012,5157,0.02412686101,2.412686101
+MSCA,engineering and technology/other engineering and technologies,6012,5157,0.002943679573,0.2943679573
+MSCA,humanities/[unspecified second-level field],6012,5157,0.0001615926572,0.01615926572
+MSCA,humanities/arts,6012,5157,0.008822959085,0.8822959085
+MSCA,humanities/history and archaeology,6012,5157,0.0481653847,4.81653847
+MSCA,humanities/languages and literature,6012,5157,0.01107179023,1.107179023
+MSCA,humanities/other humanities,6012,5157,0.001419322173,0.1419322173
+MSCA,"humanities/philosophy, ethics and religion",6012,5157,0.01487191089,1.487191089
+MSCA,medical and health sciences/[unspecified second-level field],6012,5157,0,0
+MSCA,medical and health sciences/basic medicine,6012,5157,0.05082735441,5.082735441
+MSCA,medical and health sciences/clinical medicine,6012,5157,0.04944196669,4.944196669
+MSCA,medical and health sciences/health sciences,6012,5157,0.02496875875,2.496875875
+MSCA,medical and health sciences/medical biotechnology,6012,5157,0.00869637817,0.869637817
+MSCA,medical and health sciences/other medical sciences,6012,5157,9.695559434e-05,0.009695559434
+MSCA,natural sciences/[unspecified second-level field],6012,5157,0,0
+MSCA,natural sciences/biological sciences,6012,5157,0.1535857411,15.35857411
+MSCA,natural sciences/chemical sciences,6012,5157,0.07868862172,7.868862172
+MSCA,natural sciences/computer and information sciences,6012,5157,0.0596223041,5.96223041
+MSCA,natural sciences/earth and related environmental sciences,6012,5157,0.03982720359,3.982720359
+MSCA,natural sciences/mathematics,6012,5157,0.02807403098,2.807403098
+MSCA,natural sciences/physical sciences,6012,5157,0.1050621593,10.50621593
+MSCA,social sciences/[unspecified second-level field],6012,5157,0.0005009372374,0.05009372374
+MSCA,social sciences/economics and business,6012,5157,0.02705707453,2.705707453
+MSCA,social sciences/educational sciences,6012,5157,0.003918621938,0.3918621938
+MSCA,social sciences/law,6012,5157,0.01288162799,1.288162799
+MSCA,social sciences/media and communications,6012,5157,0.001114989335,0.1114989335
+MSCA,social sciences/other social sciences,6012,5157,0.004088294228,0.4088294228
+MSCA,social sciences/political sciences,6012,5157,0.01710727598,1.710727598
+MSCA,social sciences/psychology,6012,5157,0.01008338181,1.008338181
+MSCA,social sciences/social geography,6012,5157,0.002698597376,0.2698597376
+MSCA,social sciences/sociology,6012,5157,0.0527869347,5.27869347
+RIA,agricultural sciences/[unspecified second-level field],2876,2283,0,0
+RIA,agricultural sciences/agricultural biotechnology,2876,2283,0.001545237748,0.1545237748
+RIA,"agricultural sciences/agriculture, forestry, and fisheries",2876,2283,0.03943033046,3.943033046
+RIA,agricultural sciences/animal and dairy science,2876,2283,0.003206064146,0.3206064146
+RIA,agricultural sciences/other agricultural sciences,2876,2283,0,0
+RIA,agricultural sciences/veterinary sciences,2876,2283,0.0003285151117,0.03285151117
+RIA,engineering and technology/chemical engineering,2876,2283,0.001825083954,0.1825083954
+RIA,engineering and technology/civil engineering,2876,2283,0.007063074901,0.7063074901
+RIA,"engineering and technology/electrical engineering, electronic engineering, information engineering",2876,2283,0.07225507373,7.225507373
+RIA,engineering and technology/environmental biotechnology,2876,2283,0.002117097386,0.2117097386
+RIA,engineering and technology/environmental engineering,2876,2283,0.09625492773,9.625492773
+RIA,engineering and technology/industrial biotechnology,2876,2283,0.006205285443,0.6205285443
+RIA,engineering and technology/materials engineering,2876,2283,0.02087896043,2.087896043
+RIA,engineering and technology/mechanical engineering,2876,2283,0.0396529907,3.96529907
+RIA,engineering and technology/medical engineering,2876,2283,0.00394218134,0.394218134
+RIA,engineering and technology/nanotechnology,2876,2283,0.00658246946,0.658246946
+RIA,engineering and technology/other engineering and technologies,2876,2283,0.003530929089,0.3530929089
+RIA,humanities/[unspecified second-level field],2876,2283,0.0001460067163,0.01460067163
+RIA,humanities/arts,2876,2283,0.007008322383,0.7008322383
+RIA,humanities/history and archaeology,2876,2283,0.003978683019,0.3978683019
+RIA,humanities/languages and literature,2876,2283,0.002117097386,0.2117097386
+RIA,humanities/other humanities,2876,2283,0.0002737625931,0.02737625931
+RIA,"humanities/philosophy, ethics and religion",2876,2283,0.00158782304,0.158782304
+RIA,medical and health sciences/[unspecified second-level field],2876,2283,0.0001460067163,0.01460067163
+RIA,medical and health sciences/basic medicine,2876,2283,0.03328344771,3.328344771
+RIA,medical and health sciences/clinical medicine,2876,2283,0.04034652261,4.034652261
+RIA,medical and health sciences/health sciences,2876,2283,0.04550786003,4.550786003
+RIA,medical and health sciences/medical biotechnology,2876,2283,0.004653964082,0.4653964082
+RIA,medical and health sciences/other medical sciences,2876,2283,0.0002555117535,0.02555117535
+RIA,natural sciences/[unspecified second-level field],2876,2283,0,0
+RIA,natural sciences/biological sciences,2876,2283,0.06569693873,6.569693873
+RIA,natural sciences/chemical sciences,2876,2283,0.04588869421,4.588869421
+RIA,natural sciences/computer and information sciences,2876,2283,0.1403550397,14.03550397
+RIA,natural sciences/earth and related environmental sciences,2876,2283,0.05060349443,5.060349443
+RIA,natural sciences/mathematics,2876,2283,0.007129994646,0.7129994646
+RIA,natural sciences/physical sciences,2876,2283,0.0327991921,3.27991921
+RIA,social sciences/[unspecified second-level field],2876,2283,0.003993283691,0.3993283691
+RIA,social sciences/economics and business,2876,2283,0.06553268117,6.553268117
+RIA,social sciences/educational sciences,2876,2283,0.007044824062,0.7044824062
+RIA,social sciences/law,2876,2283,0.01015963401,1.015963401
+RIA,social sciences/media and communications,2876,2283,0.001277558768,0.1277558768
+RIA,social sciences/other social sciences,2876,2283,0.001563488587,0.1563488587
+RIA,social sciences/political sciences,2876,2283,0.03473743126,3.473743126
+RIA,social sciences/psychology,2876,2283,0.004203776707,0.4203776707
+RIA,social sciences/social geography,2876,2283,0.01862802356,1.862802356
+RIA,social sciences/sociology,2876,2283,0.06626271475,6.626271475

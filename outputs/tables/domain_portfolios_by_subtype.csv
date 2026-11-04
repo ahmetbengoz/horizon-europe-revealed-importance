@@ -1,0 +1,97 @@
+family,subtype,field,total_projects_n,classified_n,fractional_share,fractional_share_pct
+CSA,HORIZON-CSA,natural sciences,1410,728,0.2945283883,29.45283883
+CSA,HORIZON-CSA,engineering and technology,1410,728,0.1660943223,16.60943223
+CSA,HORIZON-CSA,medical and health sciences,1410,728,0.1230540293,12.30540293
+CSA,HORIZON-CSA,agricultural sciences,1410,728,0.06948260073,6.948260073
+CSA,HORIZON-CSA,social sciences,1410,728,0.3161630037,31.61630037
+CSA,HORIZON-CSA,humanities,1410,728,0.03067765568,3.067765568
+CSA,HORIZON-JU-CSA,natural sciences,42,28,0.244047619,24.4047619
+CSA,HORIZON-JU-CSA,engineering and technology,42,28,0.1607142857,16.07142857
+CSA,HORIZON-JU-CSA,medical and health sciences,42,28,0.2797619048,27.97619048
+CSA,HORIZON-JU-CSA,agricultural sciences,42,28,0.03571428571,3.571428571
+CSA,HORIZON-JU-CSA,social sciences,42,28,0.2619047619,26.19047619
+CSA,HORIZON-JU-CSA,humanities,42,28,0.01785714286,1.785714286
+EIC,EIC Accelerator,natural sciences,683,599,0.3159432387,31.59432387
+EIC,EIC Accelerator,engineering and technology,683,599,0.2792153589,27.92153589
+EIC,EIC Accelerator,medical and health sciences,683,599,0.2637729549,26.37729549
+EIC,EIC Accelerator,agricultural sciences,683,599,0.03533667223,3.533667223
+EIC,EIC Accelerator,social sciences,683,599,0.09905397885,9.905397885
+EIC,EIC Accelerator,humanities,683,599,0.006677796327,0.6677796327
+EIC,EIC Pathfinder,natural sciences,401,354,0.4145480226,41.45480226
+EIC,EIC Pathfinder,engineering and technology,401,354,0.3147363465,31.47363465
+EIC,EIC Pathfinder,medical and health sciences,401,354,0.204566855,20.4566855
+EIC,EIC Pathfinder,agricultural sciences,401,354,0.01789077213,1.789077213
+EIC,EIC Pathfinder,social sciences,401,354,0.04402071563,4.402071563
+EIC,EIC Pathfinder,humanities,401,354,0.004237288136,0.4237288136
+EIC,EIC Transition,natural sciences,177,166,0.4051204819,40.51204819
+EIC,EIC Transition,engineering and technology,177,166,0.2535140562,25.35140562
+EIC,EIC Transition,medical and health sciences,177,166,0.2545180723,25.45180723
+EIC,EIC Transition,agricultural sciences,177,166,0.01907630522,1.907630522
+EIC,EIC Transition,social sciences,177,166,0.06174698795,6.174698795
+EIC,EIC Transition,humanities,177,166,0.006024096386,0.6024096386
+ERC,ERC Proof of Concept,natural sciences,928,848,0.4082154088,40.82154088
+ERC,ERC Proof of Concept,engineering and technology,928,848,0.1726611635,17.26611635
+ERC,ERC Proof of Concept,medical and health sciences,928,848,0.302672956,30.2672956
+ERC,ERC Proof of Concept,agricultural sciences,928,848,0.0222091195,2.22091195
+ERC,ERC Proof of Concept,social sciences,928,848,0.07940251572,7.940251572
+ERC,ERC Proof of Concept,humanities,928,848,0.01483883648,1.483883648
+ERC,ERC Synergy,natural sciences,128,117,0.5897435897,58.97435897
+ERC,ERC Synergy,engineering and technology,128,117,0.1103988604,11.03988604
+ERC,ERC Synergy,medical and health sciences,128,117,0.1331908832,13.31908832
+ERC,ERC Synergy,agricultural sciences,128,117,0.01566951567,1.566951567
+ERC,ERC Synergy,social sciences,128,117,0.0641025641,6.41025641
+ERC,ERC Synergy,humanities,128,117,0.08689458689,8.689458689
+ERC,ERC frontier grants,natural sciences,3936,3523,0.5153231148,51.53231148
+ERC,ERC frontier grants,engineering and technology,3936,3523,0.1049484341,10.49484341
+ERC,ERC frontier grants,medical and health sciences,3936,3523,0.1453259533,14.53259533
+ERC,ERC frontier grants,agricultural sciences,3936,3523,0.01817579714,1.817579714
+ERC,ERC frontier grants,social sciences,3936,3523,0.1361481692,13.61481692
+ERC,ERC frontier grants,humanities,3936,3523,0.08007853155,8.007853155
+IA,HORIZON-IA,natural sciences,1042,861,0.308168796,30.8168796
+IA,HORIZON-IA,engineering and technology,1042,861,0.3670150987,36.70150987
+IA,HORIZON-IA,medical and health sciences,1042,861,0.03290747193,3.290747193
+IA,HORIZON-IA,agricultural sciences,1042,861,0.05778164925,5.778164925
+IA,HORIZON-IA,social sciences,1042,861,0.2236740225,22.36740225
+IA,HORIZON-IA,humanities,1042,861,0.01045296167,1.045296167
+IA,HORIZON-JU-IA,natural sciences,174,140,0.244047619,24.4047619
+IA,HORIZON-JU-IA,engineering and technology,174,140,0.4910714286,49.10714286
+IA,HORIZON-JU-IA,medical and health sciences,174,140,0.009523809524,0.9523809524
+IA,HORIZON-JU-IA,agricultural sciences,174,140,0.08095238095,8.095238095
+IA,HORIZON-JU-IA,social sciences,174,140,0.1708333333,17.08333333
+IA,HORIZON-JU-IA,humanities,174,140,0.003571428571,0.3571428571
+MSCA,MSCA cofund,natural sciences,101,19,0.3333333333,33.33333333
+MSCA,MSCA cofund,engineering and technology,101,19,0.1052631579,10.52631579
+MSCA,MSCA cofund,medical and health sciences,101,19,0.2894736842,28.94736842
+MSCA,MSCA cofund,agricultural sciences,101,19,0.04385964912,4.385964912
+MSCA,MSCA cofund,social sciences,101,19,0.2280701754,22.80701754
+MSCA,MSCA cofund,humanities,101,19,0,0
+MSCA,MSCA doctoral networks,natural sciences,499,422,0.3799368088,37.99368088
+MSCA,MSCA doctoral networks,engineering and technology,499,422,0.217614534,21.7614534
+MSCA,MSCA doctoral networks,medical and health sciences,499,422,0.1812796209,18.12796209
+MSCA,MSCA doctoral networks,agricultural sciences,499,422,0.02152448657,2.152448657
+MSCA,MSCA doctoral networks,social sciences,499,422,0.172985782,17.2985782
+MSCA,MSCA doctoral networks,humanities,499,422,0.02665876777,2.665876777
+MSCA,MSCA postdoctoral fellowships,natural sciences,5146,4492,0.4774599288,47.74599288
+MSCA,MSCA postdoctoral fellowships,engineering and technology,5146,4492,0.143032057,14.3032057
+MSCA,MSCA postdoctoral fellowships,medical and health sciences,5146,4492,0.1298233897,12.98233897
+MSCA,MSCA postdoctoral fellowships,agricultural sciences,5146,4492,0.02992356782,2.992356782
+MSCA,MSCA postdoctoral fellowships,social sciences,5146,4492,0.1266325319,12.66325319
+MSCA,MSCA postdoctoral fellowships,humanities,5146,4492,0.09312852478,9.312852478
+MSCA,MSCA staff exchanges,natural sciences,266,224,0.3833333333,38.33333333
+MSCA,MSCA staff exchanges,engineering and technology,266,224,0.2702380952,27.02380952
+MSCA,MSCA staff exchanges,medical and health sciences,266,224,0.1162202381,11.62202381
+MSCA,MSCA staff exchanges,agricultural sciences,266,224,0.04255952381,4.255952381
+MSCA,MSCA staff exchanges,social sciences,266,224,0.1597470238,15.97470238
+MSCA,MSCA staff exchanges,humanities,266,224,0.02790178571,2.790178571
+RIA,HORIZON-JU-RIA,natural sciences,439,329,0.3221884498,32.21884498
+RIA,HORIZON-JU-RIA,engineering and technology,439,329,0.295845998,29.5845998
+RIA,HORIZON-JU-RIA,medical and health sciences,439,329,0.1864235056,18.64235056
+RIA,HORIZON-JU-RIA,agricultural sciences,439,329,0.02051671733,2.051671733
+RIA,HORIZON-JU-RIA,social sciences,439,329,0.1671732523,16.71732523
+RIA,HORIZON-JU-RIA,humanities,439,329,0.007852077001,0.7852077001
+RIA,HORIZON-RIA,natural sciences,2437,1954,0.3458887752,34.58887752
+RIA,HORIZON-RIA,engineering and technology,2437,1954,0.2543244626,25.43244626
+RIA,HORIZON-RIA,medical and health sciences,2437,1954,0.1137154555,11.37154555
+RIA,HORIZON-RIA,agricultural sciences,2437,1954,0.04854998294,4.854998294
+RIA,HORIZON-RIA,social sciences,2437,1954,0.2211873081,22.11873081
+RIA,HORIZON-RIA,humanities,2437,1954,0.01633401569,1.633401569

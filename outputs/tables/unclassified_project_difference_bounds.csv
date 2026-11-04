@@ -1,0 +1,19 @@
+family_a,family_b,field,observed_difference_pp,worst_case_difference_lower_pp,worst_case_difference_upper_pp,direction_survives_unrestricted_missingness
+RIA,IA,natural sciences,4.327255457,-15.12494891,23.1748873,False
+RIA,IA,engineering and technology,-12.40575602,-28.65800873,9.64182748,False
+RIA,IA,medical and health sciences,9.455628326,-10.26201413,28.03782208,False
+RIA,IA,agricultural sciences,-1.651216356,-19.1709577,19.12887851,False
+RIA,IA,social sciences,-0.2880299727,-18.54500265,19.75483356,False
+RIA,IA,humanities,0.5621185647,-17.2625883,21.03724791,False
+RIA,CSA,natural sciences,4.981462362,-35.98558125,32.56721821,False
+RIA,CSA,engineering and technology,9.441301244,-35.90785846,32.644941,False
+RIA,CSA,medical and health sciences,-0.4664711799,-44.78442121,23.76837824,False
+RIA,CSA,agricultural sciences,-2.372177493,-47.95319167,20.59960779,False
+RIA,CSA,social sciences,-10.07500226,-47.35043889,21.20236056,False
+RIA,CSA,humanities,-1.509112673,-48.30684516,20.2459543,False
+IA,CSA,natural sciences,0.6542069042,-38.54155339,27.07325196,False
+IA,CSA,engineering and technology,21.84705726,-24.93077078,40.68403457,False
+IA,CSA,medical and health sciences,-9.922099505,-52.20332814,13.41147721,False
+IA,CSA,agricultural sciences,-0.7209611376,-46.46315503,19.15165033,False
+IA,CSA,social sciences,-9.786972287,-46.48635729,19.12844806,False
+IA,CSA,humanities,-2.071231238,-48.72517792,16.88962743,False

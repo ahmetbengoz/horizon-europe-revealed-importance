@@ -1,78 +1,98 @@
-# Horizon Europe funding-instrument differentiation
+# Horizon Europe thematic overlap and portfolio structure
 
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![CORDIS data](https://img.shields.io/badge/data-CORDIS-003399.svg)](https://cordis.europa.eu/projects)
+Version 4 is a descriptive reanalysis of funded-project portfolios. It asks how research themes overlap across funding families, how comparisons change inside shared calls, and which comparisons are limited by incomplete classification. It does not present a new prediction or weighting method.
 
-Reproducibility package for **“Measuring funding-instrument differentiation through observable project portfolios: Evidence from Horizon Europe.”**
+The active workflow uses transparent summaries and a limited shared-call comparison. The superseded instrument-classification workflow is preserved, unchanged, under `archive/v3_instrument_classification/`. Its prediction scores are not results of version 4.
 
-The study asks a deliberately descriptive research-evaluation question: **How strongly and consistently do Horizon Europe instrument families differ in the observable portfolios of funded projects?** It compares MSCA, ERC, RIA, CSA, IA and EIC using project scale, collaboration structure, organisation mix, thematic breadth and text-structure features.
+## Frozen source and scope
 
-## What the analysis does — and does not do
-
-The package measures portfolio differentiation among funded projects. It does **not** recover evaluator preferences or official weights, rank proposals, evaluate applicant quality, or estimate causal programme effects. Rejected applications and evaluator scores are not available in CORDIS, so those claims would not be identified.
-
-Direct target encodings and near-identifiers are excluded from predictors: funding scheme, call identifiers, topic codes, legal basis, project identifier, acronym, title and status. Start year is used only to define validation cohorts.
-
-## Frozen study design
-
-| Element | Specification |
+| Item | Frozen specification |
 |---|---|
-| Official snapshot | CORDIS Horizon Europe CSV archive served 6 August 2026 |
-| Raw project records | 23,451 unique projects |
-| Mapped instrument-family records | 23,370 |
-| Primary cohort | 17,866 projects starting in 2021–2025 |
-| Provisional sensitivity cohort | 5,504 projects starting in 2026–2027 |
-| Target families | MSCA, ERC, RIA, CSA, IA, EIC |
-| Main validation | train 2021–2024; test 2025 |
-| Random seed | 20260811 |
+| Source | Official CORDIS Horizon Europe CSV archive |
+| Retrieval date | 4 November 2026 UTC |
+| CSV member date | 5 October 2026 |
+| Raw projects | 23,954 unique IDs |
+| Primary cohort | 17,809 projects starting in 2021-2025 |
+| Primary scope | Mapped Horizon funding-scheme codes; Euratom excluded |
+| EuroSciVoc-classified projects | 14,804 |
+| Domains | Six first-level scientific domains |
+| Field categories | 41 observed second-level fields plus five explicit unspecified-field categories |
+| Primary shared-call comparison | RIA versus IA; 38 cluster calls with at least five classified projects of each type |
+| Common-support sample | 709 RIA and 464 IA projects; 597 and 394 classified, respectively |
+| Random-allocation reference | 2,000 within-call reassignments; seed 20261104 |
+
+The six broad groups (MSCA, ERC, RIA, CSA, IA and EIC) are **descriptive funding families**, not six equivalent programmes or homogeneous instruments. Subtype tables separate ERC Proof of Concept/Synergy, MSCA action types, and EIC Pathfinder/Transition/Accelerator. Call identifiers are observed comparison contexts, not prediction features.
+
+## Key results and qualifications
+
+| Quantity | Result |
+|---|---|
+| EuroSciVoc coverage, CSA | 52.1% |
+| EuroSciVoc coverage, other families | 79.4%-89.9% |
+| Shared-call RIA-IA pooled domain overlap, common call mix | 97.7% |
+| Shared-call RIA-IA pooled field overlap, common call mix | 89.7% |
+| Weighted within-call domain overlap | 81.5%; random-allocation reference mean 81.5% |
+| Weighted within-call field overlap | 55.2%; random-allocation reference mean 61.6% |
+| Shared-call mean private for-profit beneficiary share (PRC) | RIA 42.9%; IA 52.1% |
+
+High thematic overlap can coexist with different project architectures. The lower within-call overlap must not be read as entirely substantive differentiation: sparse group sizes explain the domain-level reduction. Field-level overlap is about 6.3 percentage points below its finite-cell random-allocation reference, not 34.5 points of independently established instrument-specific separation.
+
+These results are conditional on the available classification. Worst-case missing-classification bounds include zero for every RIA-IA, RIA-CSA and IA-CSA broad-domain share difference; unrestricted missingness therefore prevents signing those full-portfolio differences without further assumptions. The primary shared-call sample covers only 24.7% of RIA projects and 38.2% of IA projects. The human-validated subset supports only one eligible shared call and is not an independent replication of the full comparison.
+
+No result identifies causal programme effects, impact, additionality, selection quality, evaluator preferences, formal rule compliance or instrument effectiveness. The analysis is exploratory, not preregistered. See [analysis definitions](notes/ANALYSIS_DEFINITIONS.md), [policy context](notes/POLICY_CONTEXT.md) and [interpretation limits](notes/INTERPRETATION_LIMITS.md).
 
 ## Reproduce
+
+Python 3.12.14 and the package versions in `requirements.txt` were used for the frozen outputs.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python run_all.py
+python -m unittest discover -s tests -v
+python scripts/download_snapshot.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python run_all.py --archive data_raw/cordis-HORIZONprojects-csv.zip --replicates 2000
 ```
 
-To use an existing extracted snapshot:
+On Windows, activate with `.venv\Scripts\activate` and omit the two environment-variable prefixes if necessary.
+
+For an already downloaded source archive:
 
 ```bash
-python run_all.py --skip-download --raw-dir /path/to/extracted/cordis
+python run_all.py --archive /path/to/cordis-HORIZONprojects-csv.zip --replicates 2000
 ```
 
-The full workflow can take several minutes. Raw and processed row-level data are ignored by Git; derived diagnostics, tables and figures are versioned.
+**The public CORDIS download is mutable.** The source archive is not bundled in this repository. Its SHA-256 is pinned in `config/source_snapshot.json`; the downloader and analysis stop if it does not match. Exact project-level replay requires that matching archive. A later CORDIS snapshot must never silently replace the frozen source:
 
-## Workflow
-
-1. `scripts/00_download_data.py` downloads and records the official archive.
-2. `scripts/01_build_dataset.py` repairs malformed rows deterministically, maps instrument families, constructs features and writes the role/leakage audit.
-3. `scripts/02_statistical_analysis.py` creates portfolio summaries, effect sizes, PERMANOVA and PCA diagnostics.
-4. `scripts/03_model_analysis.py` compares classifiers, performs forward-time validation, evaluates calibration, and estimates grouped importance and ablation effects.
-5. `scripts/04_robustness.py` runs exclusion, missingness, outlier, alternative-feature and temporal checks.
-
-## Key frozen results
-
-- Multivariate differentiation in the 2021–2025 cohort: PERMANOVA pseudo-*F* = 699.81, *R*² = 0.164, *p* = 0.001 (999 permutations).
-- Forward-time 2025 holdout: histogram gradient boosting macro-F1 = 0.851 and balanced accuracy = 0.849.
-- Collaborative-family subset (RIA/CSA/IA/EIC): macro-F1 = 0.825.
-- Finance/scale provides the largest predictive contribution, but non-financial structure alone retains macro-F1 = 0.733.
-- The provisional 2026–2027 cohort is weaker (macro-F1 = 0.774), appropriately signalling temporal drift and incomplete cohort maturity.
-
-## Repository map
-
-```text
-scripts/          reproducible analysis
-outputs/          main derived tables, diagnostics and figures
-notes/            release and deposition notes
-archive/          superseded v2 proxy-profile workflow (provenance only)
+```bash
+python run_all.py --archive /path/to/later-snapshot.zip --allow-new-snapshot --output-dir /path/to/separate-replication-output --replicates 2000
 ```
 
-## Data and licence
+All four figures can also be recreated from the versioned aggregate tables alone:
 
-The scripts download third-party CORDIS data from the European Commission. Raw data are not redistributed. Code is released under the MIT License; the source dataset remains governed by its own terms.
+```bash
+python scripts/render_frozen_figures.py
+```
+
+## Outputs
+
+- `outputs/tables/`: cohort coverage, architectural summaries, domain/field portfolios, all pairwise overlaps, common-support flows, within-call comparisons, finite-cell references and sensitivity checks.
+- `outputs/diagnostics/`: source fingerprints, cohort attrition, organisation diagnostics, analysis invariants and output checksums.
+- `outputs/figures/`: four 600 dpi JPEG figures with captions and alternative text.
+- `portfolio/`: active analysis implementation; no instrument classifier, PERMANOVA, PCA or calibration pipeline.
+- `tests/`: synthetic tests of CSV repair, missingness, fractional allocation, common support and random-allocation references.
+- `config/`: frozen source and analysis definitions.
+
+Raw files, private project-level caches and simulated reference draws are not tracked. Code uses the MIT licence; third-party CORDIS data remain subject to their source terms.
+
+## Releases and citation
+
+Use the existing repository and publish the next release as **`v4.0.0`**. `.zenodo.json` supplies updated software metadata. [Release and DOI instructions](notes/RELEASE_AND_DOI.md) distinguish the existing version DOI from the all-version concept DOI.
+
+Do not cite `10.5281/zenodo.19147888` as the archive of these v4 results: it identifies v3.0.0. Obtain the DOI for the actual v4.0.0 Zenodo record after release publication. No v4 DOI has been invented or inserted in advance. The related manuscript is intentionally not included in this code-first release preparation.
 
 ## Version history
 
-`v3.0.0` establishes the funding-instrument differentiation identity. The superseded proxy-profile code and outputs are retained in `archive/v2_proxy_profiles/` for provenance and should not be used to support the new article's claims.
+- `v4.0.0`: thematic overlap, shared-call comparison, selective classification coverage and policy-context interpretation.
+- `v3.0.0`: superseded instrument-classification analysis, retained under `archive/v3_instrument_classification/` and the original tag.
+- `v2`: superseded proxy-profile workflow under `archive/v2_proxy_profiles/`.

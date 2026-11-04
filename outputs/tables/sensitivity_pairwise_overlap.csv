@@ -1,0 +1,211 @@
+family_a,family_b,level,specification,classified_a_n,classified_b_n,overlap,total_variation_distance
+MSCA,ERC,domain,leaf-frequency allocation,5157,4488,0.9279349331,0.07206506688
+MSCA,RIA,domain,leaf-frequency allocation,5157,2283,0.7896167566,0.2103832434
+MSCA,CSA,domain,leaf-frequency allocation,5157,756,0.7535935899,0.2464064101
+MSCA,IA,domain,leaf-frequency allocation,5157,1001,0.6380107192,0.3619892808
+MSCA,EIC,domain,leaf-frequency allocation,5157,1119,0.7462409995,0.2537590005
+ERC,RIA,domain,leaf-frequency allocation,4488,2283,0.7348160872,0.2651839128
+ERC,CSA,domain,leaf-frequency allocation,4488,756,0.7004886045,0.2995113955
+ERC,IA,domain,leaf-frequency allocation,4488,1001,0.5832100498,0.4167899502
+ERC,EIC,domain,leaf-frequency allocation,4488,1119,0.7427517965,0.2572482035
+RIA,CSA,domain,leaf-frequency allocation,2283,756,0.8476867495,0.1523132505
+RIA,IA,domain,leaf-frequency allocation,2283,1001,0.84545324,0.15454676
+RIA,EIC,domain,leaf-frequency allocation,2283,1119,0.8367267369,0.1632732631
+CSA,IA,domain,leaf-frequency allocation,756,1001,0.7541148666,0.2458851334
+CSA,EIC,domain,leaf-frequency allocation,756,1119,0.6871586734,0.3128413266
+IA,EIC,domain,leaf-frequency allocation,1001,1119,0.7090119443,0.2909880557
+MSCA,ERC,field,equal distinct second-level fields,5157,4488,0.8683713504,0.1316286496
+MSCA,RIA,field,equal distinct second-level fields,5157,2283,0.6540066061,0.3459933939
+MSCA,CSA,field,equal distinct second-level fields,5157,756,0.6794255612,0.3205744388
+MSCA,IA,field,equal distinct second-level fields,5157,1001,0.5179890693,0.4820109307
+MSCA,EIC,field,equal distinct second-level fields,5157,1119,0.6988366715,0.3011633285
+ERC,RIA,field,equal distinct second-level fields,4488,2283,0.5983364165,0.4016635835
+ERC,CSA,field,equal distinct second-level fields,4488,756,0.6322816753,0.3677183247
+ERC,IA,field,equal distinct second-level fields,4488,1001,0.4681974072,0.5318025928
+ERC,EIC,field,equal distinct second-level fields,4488,1119,0.6993932883,0.3006067117
+RIA,CSA,field,equal distinct second-level fields,2283,756,0.76459369,0.23540631
+RIA,IA,field,equal distinct second-level fields,2283,1001,0.7969233059,0.2030766941
+RIA,EIC,field,equal distinct second-level fields,2283,1119,0.6768337054,0.3231662946
+CSA,IA,field,equal distinct second-level fields,756,1001,0.6462748671,0.3537251329
+CSA,EIC,field,equal distinct second-level fields,756,1119,0.608394447,0.391605553
+IA,EIC,field,equal distinct second-level fields,1001,1119,0.5856023036,0.4143976964
+MSCA,ERC,domain,human-validated project flag only,422,610,0.8991770906,0.1008229094
+MSCA,RIA,domain,human-validated project flag only,422,363,0.8026941104,0.1973058896
+MSCA,CSA,domain,human-validated project flag only,422,88,0.77007486,0.22992514
+MSCA,IA,domain,human-validated project flag only,422,145,0.700100779,0.299899221
+MSCA,EIC,domain,human-validated project flag only,422,130,0.7137653421,0.2862346579
+ERC,RIA,domain,human-validated project flag only,610,363,0.7243429075,0.2756570925
+ERC,CSA,domain,human-validated project flag only,610,88,0.697311227,0.302688773
+ERC,IA,domain,human-validated project flag only,610,145,0.621749576,0.378250424
+ERC,EIC,domain,human-validated project flag only,610,130,0.6372425389,0.3627574611
+RIA,CSA,domain,human-validated project flag only,363,88,0.8306646006,0.1693353994
+RIA,IA,domain,human-validated project flag only,363,145,0.8469142839,0.1530857161
+RIA,EIC,domain,human-validated project flag only,363,130,0.8053348167,0.1946651833
+CSA,IA,domain,human-validated project flag only,88,145,0.7120428422,0.2879571578
+CSA,EIC,domain,human-validated project flag only,88,130,0.6359994172,0.3640005828
+IA,EIC,domain,human-validated project flag only,145,130,0.8029840849,0.1970159151
+MSCA,ERC,field,human-validated project flag only,422,610,0.8576184402,0.1423815598
+MSCA,RIA,field,human-validated project flag only,422,363,0.6394566446,0.3605433554
+MSCA,CSA,field,human-validated project flag only,422,88,0.6058077816,0.3941922184
+MSCA,IA,field,human-validated project flag only,422,145,0.5248797007,0.4751202993
+MSCA,EIC,field,human-validated project flag only,422,130,0.6508359663,0.3491640337
+ERC,RIA,field,human-validated project flag only,610,363,0.5903948828,0.4096051172
+ERC,CSA,field,human-validated project flag only,610,88,0.5715815946,0.4284184054
+ERC,IA,field,human-validated project flag only,610,145,0.4770562465,0.5229437535
+ERC,EIC,field,human-validated project flag only,610,130,0.6059653916,0.3940346084
+RIA,CSA,field,human-validated project flag only,363,88,0.7351737068,0.2648262932
+RIA,IA,field,human-validated project flag only,363,145,0.814382329,0.185617671
+RIA,EIC,field,human-validated project flag only,363,130,0.6039815403,0.3960184597
+CSA,IA,field,human-validated project flag only,88,145,0.6147183037,0.3852816963
+CSA,EIC,field,human-validated project flag only,88,130,0.4767676768,0.5232323232
+IA,EIC,field,human-validated project flag only,145,130,0.575998379,0.424001621
+MSCA,ERC,domain,terminated projects excluded,4431,4445,0.9252984728,0.07470152724
+MSCA,RIA,domain,terminated projects excluded,4431,2282,0.8008540405,0.1991459595
+MSCA,CSA,domain,terminated projects excluded,4431,751,0.7698890559,0.2301109441
+MSCA,IA,domain,terminated projects excluded,4431,993,0.657189596,0.342810404
+MSCA,EIC,domain,terminated projects excluded,4431,1100,0.7598109566,0.2401890434
+ERC,RIA,domain,terminated projects excluded,4445,2282,0.7423835057,0.2576164943
+ERC,CSA,domain,terminated projects excluded,4445,751,0.7114185211,0.2885814789
+ERC,IA,domain,terminated projects excluded,4445,993,0.5987190612,0.4012809388
+ERC,EIC,domain,terminated projects excluded,4445,1100,0.7560825067,0.2439174933
+RIA,CSA,domain,terminated projects excluded,2282,751,0.8555244191,0.1444755809
+RIA,IA,domain,terminated projects excluded,2282,993,0.8563355554,0.1436644446
+RIA,EIC,domain,terminated projects excluded,2282,1100,0.8351884312,0.1648115688
+CSA,IA,domain,terminated projects excluded,751,993,0.7767572072,0.2232427928
+CSA,EIC,domain,terminated projects excluded,751,1100,0.695328451,0.304671549
+IA,EIC,domain,terminated projects excluded,993,1100,0.7241477463,0.2758522537
+MSCA,ERC,field,terminated projects excluded,4431,4445,0.866224913,0.133775087
+MSCA,RIA,field,terminated projects excluded,4431,2282,0.6545604614,0.3454395386
+MSCA,CSA,field,terminated projects excluded,4431,751,0.6837530225,0.3162469775
+MSCA,IA,field,terminated projects excluded,4431,993,0.5243998462,0.4756001538
+MSCA,EIC,field,terminated projects excluded,4431,1100,0.7071839958,0.2928160042
+ERC,RIA,field,terminated projects excluded,4445,2282,0.5987976905,0.4012023095
+ERC,CSA,field,terminated projects excluded,4445,751,0.6308713233,0.3691286767
+ERC,IA,field,terminated projects excluded,4445,993,0.4755096443,0.5244903557
+ERC,EIC,field,terminated projects excluded,4445,1100,0.7037880918,0.2962119082
+RIA,CSA,field,terminated projects excluded,2282,751,0.7682032601,0.2317967399
+RIA,IA,field,terminated projects excluded,2282,993,0.8017975166,0.1982024834
+RIA,EIC,field,terminated projects excluded,2282,1100,0.6760144057,0.3239855943
+CSA,IA,field,terminated projects excluded,751,993,0.6614113002,0.3385886998
+CSA,EIC,field,terminated projects excluded,751,1100,0.609698113,0.390301887
+IA,EIC,field,terminated projects excluded,993,1100,0.5848863764,0.4151136236
+MSCA,ERC,domain,ERC PoC and Synergy excluded,5157,3523,0.9343319723,0.06566802771
+MSCA,RIA,domain,ERC PoC and Synergy excluded,5157,2283,0.7983739277,0.2016260723
+MSCA,CSA,domain,ERC PoC and Synergy excluded,5157,756,0.7683151426,0.2316848574
+MSCA,IA,domain,ERC PoC and Synergy excluded,5157,1001,0.6549239042,0.3450760958
+MSCA,EIC,domain,ERC PoC and Synergy excluded,5157,1119,0.7582429757,0.2417570243
+ERC,RIA,domain,ERC PoC and Synergy excluded,3523,2283,0.7410507622,0.2589492378
+ERC,CSA,domain,ERC PoC and Synergy excluded,3523,756,0.7109919771,0.2890080229
+ERC,IA,domain,ERC PoC and Synergy excluded,3523,1001,0.5976007387,0.4023992613
+ERC,EIC,domain,ERC PoC and Synergy excluded,3523,1119,0.7107349626,0.2892650374
+RIA,CSA,domain,ERC PoC and Synergy excluded,2283,756,0.8557723639,0.1442276361
+RIA,IA,domain,ERC PoC and Synergy excluded,2283,1001,0.8565499765,0.1434500235
+RIA,EIC,domain,ERC PoC and Synergy excluded,2283,1119,0.8362985419,0.1637014581
+CSA,IA,domain,ERC PoC and Synergy excluded,756,1001,0.7749873583,0.2250126417
+CSA,EIC,domain,ERC PoC and Synergy excluded,756,1119,0.6967356176,0.3032643824
+IA,EIC,domain,ERC PoC and Synergy excluded,1001,1119,0.7248014869,0.2751985131
+MSCA,ERC,field,ERC PoC and Synergy excluded,5157,3523,0.8667956523,0.1332043477
+MSCA,RIA,field,ERC PoC and Synergy excluded,5157,2283,0.654714297,0.345285703
+MSCA,CSA,field,ERC PoC and Synergy excluded,5157,756,0.6826504312,0.3173495688
+MSCA,IA,field,ERC PoC and Synergy excluded,5157,1001,0.5246439451,0.4753560549
+MSCA,EIC,field,ERC PoC and Synergy excluded,5157,1119,0.7039606086,0.2960393914
+ERC,RIA,field,ERC PoC and Synergy excluded,3523,2283,0.5912831507,0.4087168493
+ERC,CSA,field,ERC PoC and Synergy excluded,3523,756,0.6298168984,0.3701831016
+ERC,IA,field,ERC PoC and Synergy excluded,3523,1001,0.4671163195,0.5328836805
+ERC,EIC,field,ERC PoC and Synergy excluded,3523,1119,0.6558894417,0.3441105583
+RIA,CSA,field,ERC PoC and Synergy excluded,2283,756,0.7689067689,0.2310932311
+RIA,IA,field,ERC PoC and Synergy excluded,2283,1001,0.8003362822,0.1996637178
+RIA,EIC,field,ERC PoC and Synergy excluded,2283,1119,0.6749458836,0.3250541164
+CSA,IA,field,ERC PoC and Synergy excluded,756,1001,0.6592723121,0.3407276879
+CSA,EIC,field,ERC PoC and Synergy excluded,756,1119,0.6096039548,0.3903960452
+IA,EIC,field,ERC PoC and Synergy excluded,1001,1119,0.58401525,0.41598475
+MSCA,ERC,domain,joint undertaking action codes excluded,5157,4488,0.9271260258,0.07287397423
+MSCA,RIA,domain,joint undertaking action codes excluded,5157,1954,0.7925338122,0.2074661878
+MSCA,CSA,domain,joint undertaking action codes excluded,5157,728,0.7648556392,0.2351443608
+MSCA,IA,domain,joint undertaking action codes excluded,5157,861,0.6681247955,0.3318752045
+MSCA,EIC,domain,joint undertaking action codes excluded,5157,1119,0.7582429757,0.2417570243
+ERC,RIA,domain,joint undertaking action codes excluded,4488,1954,0.7362435048,0.2637564952
+ERC,CSA,domain,joint undertaking action codes excluded,4488,728,0.7085653317,0.2914346683
+ERC,IA,domain,joint undertaking action codes excluded,4488,861,0.611834488,0.388165512
+ERC,EIC,domain,joint undertaking action codes excluded,4488,1119,0.7537821043,0.2462178957
+RIA,CSA,domain,joint undertaking action codes excluded,1954,728,0.8604094728,0.1395905272
+RIA,IA,domain,joint undertaking action codes excluded,1954,861,0.8755909832,0.1244090168
+RIA,EIC,domain,joint undertaking action codes excluded,1954,1119,0.8232524943,0.1767475057
+CSA,IA,domain,joint undertaking action codes excluded,728,861,0.7854388159,0.2145611841
+CSA,EIC,domain,joint undertaking action codes excluded,728,1119,0.6930005409,0.3069994591
+IA,EIC,domain,joint undertaking action codes excluded,861,1119,0.7370399259,0.2629600741
+MSCA,ERC,field,joint undertaking action codes excluded,5157,4488,0.8666504916,0.1333495084
+MSCA,RIA,field,joint undertaking action codes excluded,5157,1954,0.6493928623,0.3506071377
+MSCA,CSA,field,joint undertaking action codes excluded,5157,728,0.6837124479,0.3162875521
+MSCA,IA,field,joint undertaking action codes excluded,5157,861,0.5251336039,0.4748663961
+MSCA,EIC,field,joint undertaking action codes excluded,5157,1119,0.7039606086,0.2960393914
+ERC,RIA,field,joint undertaking action codes excluded,4488,1954,0.5926147475,0.4073852525
+ERC,CSA,field,joint undertaking action codes excluded,4488,728,0.6314345309,0.3685654691
+ERC,IA,field,joint undertaking action codes excluded,4488,861,0.47577386,0.52422614
+ERC,EIC,field,joint undertaking action codes excluded,4488,1119,0.7029710197,0.2970289803
+RIA,CSA,field,joint undertaking action codes excluded,1954,728,0.7775151711,0.2224848289
+RIA,IA,field,joint undertaking action codes excluded,1954,861,0.8158992797,0.1841007203
+RIA,EIC,field,joint undertaking action codes excluded,1954,1119,0.6623884964,0.3376115036
+CSA,IA,field,joint undertaking action codes excluded,728,861,0.6711545286,0.3288454714
+CSA,EIC,field,joint undertaking action codes excluded,728,1119,0.613076177,0.386923823
+IA,EIC,field,joint undertaking action codes excluded,861,1119,0.5796450601,0.4203549399
+MSCA,ERC,domain,starts 2022-2024 only,3507,3285,0.9260008272,0.07399917278
+MSCA,RIA,domain,starts 2022-2024 only,3507,1898,0.7975194075,0.2024805925
+MSCA,CSA,domain,starts 2022-2024 only,3507,657,0.7683307879,0.2316692121
+MSCA,IA,domain,starts 2022-2024 only,3507,802,0.6462828825,0.3537171175
+MSCA,EIC,domain,starts 2022-2024 only,3507,904,0.7584675203,0.2415324797
+ERC,RIA,domain,starts 2022-2024 only,3285,1898,0.7401728915,0.2598271085
+ERC,CSA,domain,starts 2022-2024 only,3285,657,0.7109842719,0.2890157281
+ERC,IA,domain,starts 2022-2024 only,3285,802,0.5889363666,0.4110636334
+ERC,EIC,domain,starts 2022-2024 only,3285,904,0.7501121067,0.2498878933
+RIA,CSA,domain,starts 2022-2024 only,1898,657,0.8504117395,0.1495882605
+RIA,IA,domain,starts 2022-2024 only,1898,802,0.848763475,0.151236525
+RIA,EIC,domain,starts 2022-2024 only,1898,904,0.8328282605,0.1671717395
+CSA,IA,domain,starts 2022-2024 only,657,802,0.7677612792,0.2322387208
+CSA,EIC,domain,starts 2022-2024 only,657,904,0.6958478132,0.3041521868
+IA,EIC,domain,starts 2022-2024 only,802,904,0.7089353957,0.2910646043
+MSCA,ERC,field,starts 2022-2024 only,3507,3285,0.8692919069,0.1307080931
+MSCA,RIA,field,starts 2022-2024 only,3507,1898,0.6541943277,0.3458056723
+MSCA,CSA,field,starts 2022-2024 only,3507,657,0.689270788,0.310729212
+MSCA,IA,field,starts 2022-2024 only,3507,802,0.507757091,0.492242909
+MSCA,EIC,field,starts 2022-2024 only,3507,904,0.7058835158,0.2941164842
+ERC,RIA,field,starts 2022-2024 only,3285,1898,0.5937101432,0.4062898568
+ERC,CSA,field,starts 2022-2024 only,3285,657,0.6327321157,0.3672678843
+ERC,IA,field,starts 2022-2024 only,3285,802,0.4553424763,0.5446575237
+ERC,EIC,field,starts 2022-2024 only,3285,904,0.699663373,0.300336627
+RIA,CSA,field,starts 2022-2024 only,1898,657,0.7556945908,0.2443054092
+RIA,IA,field,starts 2022-2024 only,1898,802,0.7946410573,0.2053589427
+RIA,EIC,field,starts 2022-2024 only,1898,904,0.6683261951,0.3316738049
+CSA,IA,field,starts 2022-2024 only,657,802,0.6411100241,0.3588899759
+CSA,EIC,field,starts 2022-2024 only,657,904,0.6069922056,0.3930077944
+IA,EIC,field,starts 2022-2024 only,802,904,0.5704814062,0.4295185938
+MSCA,ERC,domain,unspecified second-level fields excluded,5150,4483,0.9273666805,0.07263331955
+MSCA,RIA,domain,unspecified second-level fields excluded,5150,2266,0.7993045013,0.2006954987
+MSCA,CSA,domain,unspecified second-level fields excluded,5150,755,0.7685023468,0.2314976532
+MSCA,IA,domain,unspecified second-level fields excluded,5150,998,0.6543608187,0.3456391813
+MSCA,EIC,domain,unspecified second-level fields excluded,5150,1117,0.758072139,0.241927861
+ERC,RIA,domain,unspecified second-level fields excluded,4483,2266,0.7432323113,0.2567676887
+ERC,CSA,domain,unspecified second-level fields excluded,4483,755,0.7124301568,0.2875698432
+ERC,IA,domain,unspecified second-level fields excluded,4483,998,0.5982886287,0.4017113713
+ERC,EIC,domain,unspecified second-level fields excluded,4483,1117,0.7536534118,0.2463465882
+RIA,CSA,domain,unspecified second-level fields excluded,2266,755,0.8531373174,0.1468626826
+RIA,IA,domain,unspecified second-level fields excluded,2266,998,0.8550563174,0.1449436826
+RIA,EIC,domain,unspecified second-level fields excluded,2266,1117,0.8389536011,0.1610463989
+CSA,IA,domain,unspecified second-level fields excluded,755,998,0.7750429114,0.2249570886
+CSA,EIC,domain,unspecified second-level fields excluded,755,1117,0.6971125551,0.3028874449
+IA,EIC,domain,unspecified second-level fields excluded,998,1117,0.7241362761,0.2758637239
+MSCA,ERC,field,unspecified second-level fields excluded,5150,4483,0.8669226121,0.1330773879
+MSCA,RIA,field,unspecified second-level fields excluded,5150,2266,0.6552340885,0.3447659115
+MSCA,CSA,field,unspecified second-level fields excluded,5150,755,0.6831444416,0.3168555584
+MSCA,IA,field,unspecified second-level fields excluded,5150,998,0.5239683801,0.4760316199
+MSCA,EIC,field,unspecified second-level fields excluded,5150,1117,0.7036903311,0.2963096689
+ERC,RIA,field,unspecified second-level fields excluded,4483,2266,0.599533821,0.400466179
+ERC,CSA,field,unspecified second-level fields excluded,4483,755,0.6318616425,0.3681383575
+ERC,IA,field,unspecified second-level fields excluded,4483,998,0.4744956112,0.5255043888
+ERC,EIC,field,unspecified second-level fields excluded,4483,1117,0.7032263667,0.2967736333
+RIA,CSA,field,unspecified second-level fields excluded,2266,755,0.770669118,0.229330882
+RIA,IA,field,unspecified second-level fields excluded,2266,998,0.8016686752,0.1983313248
+RIA,EIC,field,unspecified second-level fields excluded,2266,1117,0.6758864141,0.3241135859
+CSA,IA,field,unspecified second-level fields excluded,755,998,0.6598309386,0.3401690614
+CSA,EIC,field,unspecified second-level fields excluded,755,1117,0.6100961922,0.3899038078
+IA,EIC,field,unspecified second-level fields excluded,998,1117,0.5834119348,0.4165880652

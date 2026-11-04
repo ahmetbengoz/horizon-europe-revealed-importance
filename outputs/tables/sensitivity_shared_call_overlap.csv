@@ -1,0 +1,23 @@
+specification,level,eligible_calls_n,RIA_total_n,IA_total_n,standardised_pooled_overlap,weighted_within_call_overlap
+human-validated project flag only,domain,1,5,6,0.7333333333,0.7333333333
+human-validated project flag only,field,1,5,6,0.3388888889,0.3388888889
+terminated projects excluded,domain,38,708,461,0.9746015777,0.8141238612
+terminated projects excluded,field,38,708,461,0.8929250773,0.5537137634
+ERC PoC and Synergy excluded,domain,38,709,464,0.9768427255,0.8153943295
+ERC PoC and Synergy excluded,field,38,709,464,0.8974526197,0.5523646459
+joint undertaking action codes excluded,domain,38,709,464,0.9768427255,0.8153943295
+joint undertaking action codes excluded,field,38,709,464,0.8974526197,0.5523646459
+starts 2022-2024 only,domain,33,648,408,0.9853877841,0.8155566254
+starts 2022-2024 only,field,33,648,408,0.899677311,0.5546114318
+unspecified second-level fields excluded,domain,38,704,463,0.9758012528,0.8145581157
+unspecified second-level fields excluded,field,38,704,463,0.9008227973,0.5541632967
+shared-call minimum 1 per family,domain,105,1236,798,0.9616120516,0.712474038
+shared-call minimum 1 per family,field,105,1236,798,0.8890897493,0.4740372589
+shared-call minimum 3 per family,domain,68,1013,635,0.9623580905,0.7690923955
+shared-call minimum 3 per family,field,68,1013,635,0.8926568982,0.5274793768
+shared-call minimum 5 per family,domain,38,709,464,0.9768427255,0.8153943295
+shared-call minimum 5 per family,field,38,709,464,0.8974526197,0.5523646459
+shared-call minimum 10 per family,domain,15,392,247,0.9709760711,0.8062085844
+shared-call minimum 10 per family,field,15,392,247,0.8432042786,0.5599653821
+shared-call minimum 20 per family,domain,1,49,21,0.728003876,0.728003876
+shared-call minimum 20 per family,field,1,49,21,0.6623062016,0.6623062016

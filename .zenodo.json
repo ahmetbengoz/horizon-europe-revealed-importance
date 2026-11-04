@@ -1,0 +1,15 @@
+{
+  "title": "Horizon Europe thematic overlap and portfolio structure",
+  "version": "v4.0.0",
+  "upload_type": "software",
+  "creators": [{"name": "ahmetbengoz"}],
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "Descriptive reanalysis of Horizon Europe funding portfolios. Version 4 replaces instrument-prediction models with transparent project summaries, EuroSciVoc research-domain and research-field portfolios, classification-coverage audits, shared-call RIA-IA comparisons, finite-cell random-allocation references and explicit missing-classification bounds. The frozen primary cohort contains 17,809 projects starting in 2021-2025; 14,804 have EuroSciVoc classification. The official CORDIS archive was retrieved on 4 November 2026 and contains CSV files dated 5 October 2026. Raw and processed project-level data are not redistributed. Source hashes, executable analysis code, aggregate CSV outputs, 600 dpi JPEG figures and automated tests are included. The work describes observed funded portfolios, not causal programme effects, instrument effectiveness, evaluator preferences or formal compliance. Earlier v2 and v3 workflows are preserved in archive/ for provenance and are not part of the active analysis.",
+  "keywords": ["Horizon Europe", "CORDIS", "research funding", "science policy", "thematic overlap", "portfolio analysis", "research evaluation"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/ahmetbengoz/horizon-europe-revealed-importance/tree/v4.0.0", "relation": "isSupplementTo", "resource_type": "software"},
+    {"identifier": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip", "relation": "isDerivedFrom", "resource_type": "dataset"}
+  ]
+}

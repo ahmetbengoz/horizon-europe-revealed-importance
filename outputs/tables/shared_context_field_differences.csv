@@ -1,0 +1,469 @@
+family_a,family_b,context,level,field,a_standardised_share,b_standardised_share,a_minus_b_pp
+RIA,IA,masterCall,domain,natural sciences,0.3214684088,0.3125945422,0.8873866629
+RIA,IA,masterCall,domain,engineering and technology,0.4249085973,0.4221513268,0.2757270463
+RIA,IA,masterCall,domain,medical and health sciences,0.03749161621,0.02950434091,0.7987275301
+RIA,IA,masterCall,domain,agricultural sciences,0.0473452269,0.04816605151,-0.08208246151
+RIA,IA,masterCall,domain,social sciences,0.1626360671,0.1849725169,-2.233644985
+RIA,IA,masterCall,domain,humanities,0.006150083695,0.002611221622,0.3538862073
+RIA,IA,masterCall,field,agricultural sciences/[unspecified second-level field],0,0,0
+RIA,IA,masterCall,field,agricultural sciences/agricultural biotechnology,0.003348451714,0.001449275362,0.1899176352
+RIA,IA,masterCall,field,"agricultural sciences/agriculture, forestry, and fisheries",0.03969771037,0.04438250911,-0.4684798743
+RIA,IA,masterCall,field,agricultural sciences/animal and dairy science,0.004299064817,0.001055494662,0.3243570155
+RIA,IA,masterCall,field,agricultural sciences/other agricultural sciences,0,0.001278772379,-0.1278772379
+RIA,IA,masterCall,field,agricultural sciences/veterinary sciences,0,0,0
+RIA,IA,masterCall,field,engineering and technology/chemical engineering,0.003792976902,0.006448328124,-0.2655351222
+RIA,IA,masterCall,field,engineering and technology/civil engineering,0.009185796817,0.009080598643,0.01051981741
+RIA,IA,masterCall,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.08516586023,0.09054387601,-0.5378015778
+RIA,IA,masterCall,field,engineering and technology/environmental biotechnology,0.001885245492,0.002173913043,-0.02886675514
+RIA,IA,masterCall,field,engineering and technology/environmental engineering,0.1803380842,0.2140047815,-3.366669723
+RIA,IA,masterCall,field,engineering and technology/industrial biotechnology,0.01049588475,0.009466490812,0.102939394
+RIA,IA,masterCall,field,engineering and technology/materials engineering,0.04029407924,0.03069582118,0.9598258062
+RIA,IA,masterCall,field,engineering and technology/mechanical engineering,0.07595520247,0.05508684045,2.086836201
+RIA,IA,masterCall,field,engineering and technology/medical engineering,0,0.001159775504,-0.1159775504
+RIA,IA,masterCall,field,engineering and technology/nanotechnology,0.01349946755,0.001918158568,1.158130898
+RIA,IA,masterCall,field,engineering and technology/other engineering and technologies,0.004295999618,0.00157274304,0.2723256578
+RIA,IA,masterCall,field,humanities/[unspecified second-level field],0,0,0
+RIA,IA,masterCall,field,humanities/arts,0.003425387722,0.00193236715,0.1493020572
+RIA,IA,masterCall,field,humanities/history and archaeology,0.001574748071,0,0.1574748071
+RIA,IA,masterCall,field,humanities/languages and literature,0,0,0
+RIA,IA,masterCall,field,humanities/other humanities,0,0,0
+RIA,IA,masterCall,field,"humanities/philosophy, ethics and religion",0.001149947902,0.0006788544725,0.04710934293
+RIA,IA,masterCall,field,medical and health sciences/[unspecified second-level field],0.0004626049948,0,0.04626049948
+RIA,IA,masterCall,field,medical and health sciences/basic medicine,0.007548867886,0.00376933382,0.3779534065
+RIA,IA,masterCall,field,medical and health sciences/clinical medicine,0.008038564666,0.005868144359,0.2170420307
+RIA,IA,masterCall,field,medical and health sciences/health sciences,0.01614079435,0.01460755076,0.1533243586
+RIA,IA,masterCall,field,medical and health sciences/medical biotechnology,0.00530078431,0.005259311963,0.004147234742
+RIA,IA,masterCall,field,medical and health sciences/other medical sciences,0,0,0
+RIA,IA,masterCall,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,IA,masterCall,field,natural sciences/biological sciences,0.03351358853,0.03500355431,-0.1489965775
+RIA,IA,masterCall,field,natural sciences/chemical sciences,0.07552110385,0.09127540611,-1.575430226
+RIA,IA,masterCall,field,natural sciences/computer and information sciences,0.1398333489,0.1426395193,-0.2806170428
+RIA,IA,masterCall,field,natural sciences/earth and related environmental sciences,0.02452810741,0.02433365311,0.01944543006
+RIA,IA,masterCall,field,natural sciences/mathematics,0.01355894814,0.004543274213,0.9015673929
+RIA,IA,masterCall,field,natural sciences/physical sciences,0.03451331201,0.01479913515,1.971417686
+RIA,IA,masterCall,field,social sciences/[unspecified second-level field],0.003270557235,0.0004997501249,0.277080711
+RIA,IA,masterCall,field,social sciences/economics and business,0.0807605628,0.1032817433,-2.252118047
+RIA,IA,masterCall,field,social sciences/educational sciences,0.003231806557,0,0.3231806557
+RIA,IA,masterCall,field,social sciences/law,0.005718683931,0.0006975122065,0.5021171724
+RIA,IA,masterCall,field,social sciences/media and communications,0.0002898550725,0.0002652268637,0.002462820877
+RIA,IA,masterCall,field,social sciences/other social sciences,0,0,0
+RIA,IA,masterCall,field,social sciences/political sciences,0.01609633609,0.01883742225,-0.2741086153
+RIA,IA,masterCall,field,social sciences/psychology,0.003022046983,0.004049445865,-0.1027398882
+RIA,IA,masterCall,field,social sciences/social geography,0.01719828376,0.02340305687,-0.6204773114
+RIA,IA,masterCall,field,social sciences/sociology,0.03304793466,0.03393835949,-0.08904248298
+RIA,IA,cluster_call_year,domain,natural sciences,0.3606999423,0.308019489,5.268045335
+RIA,IA,cluster_call_year,domain,engineering and technology,0.332629154,0.3679470135,-3.531785944
+RIA,IA,cluster_call_year,domain,medical and health sciences,0.04326001787,0.03889157017,0.4368447693
+RIA,IA,cluster_call_year,domain,agricultural sciences,0.06093146286,0.05772588005,0.3205582807
+RIA,IA,cluster_call_year,domain,social sciences,0.1940086598,0.2115852708,-1.757661105
+RIA,IA,cluster_call_year,domain,humanities,0.008470763125,0.01583077648,-0.7360013357
+RIA,IA,cluster_call_year,field,agricultural sciences/[unspecified second-level field],0,0,0
+RIA,IA,cluster_call_year,field,agricultural sciences/agricultural biotechnology,0.002217397645,0.002532748106,-0.03153504612
+RIA,IA,cluster_call_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.05372847975,0.05137911045,0.2349369297
+RIA,IA,cluster_call_year,field,agricultural sciences/animal and dairy science,0.00456667124,0.002273938469,0.2292732771
+RIA,IA,cluster_call_year,field,agricultural sciences/other agricultural sciences,0,0.0009702556017,-0.09702556017
+RIA,IA,cluster_call_year,field,agricultural sciences/veterinary sciences,0.0004189142247,0.0005698274237,-0.0150913199
+RIA,IA,cluster_call_year,field,engineering and technology/chemical engineering,0.002405933986,0.003650930175,-0.1244996189
+RIA,IA,cluster_call_year,field,engineering and technology/civil engineering,0.007417729054,0.01951896777,-1.210123872
+RIA,IA,cluster_call_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.09191987948,0.08573240288,0.61874766
+RIA,IA,cluster_call_year,field,engineering and technology/environmental biotechnology,0.002724806243,0.001367203959,0.1357602283
+RIA,IA,cluster_call_year,field,engineering and technology/environmental engineering,0.1260290654,0.1686213567,-4.259229124
+RIA,IA,cluster_call_year,field,engineering and technology/industrial biotechnology,0.007627858557,0.01356794221,-0.5940083652
+RIA,IA,cluster_call_year,field,engineering and technology/materials engineering,0.02643894557,0.02740123323,-0.09622876585
+RIA,IA,cluster_call_year,field,engineering and technology/mechanical engineering,0.05303237141,0.03753767239,1.549469902
+RIA,IA,cluster_call_year,field,engineering and technology/medical engineering,0.001338572111,0.001398324407,-0.005975229515
+RIA,IA,cluster_call_year,field,engineering and technology/nanotechnology,0.008621773826,0.0030295077,0.5592266126
+RIA,IA,cluster_call_year,field,engineering and technology/other engineering and technologies,0.005072218346,0.006121472066,-0.1049253719
+RIA,IA,cluster_call_year,field,humanities/[unspecified second-level field],0,0,0
+RIA,IA,cluster_call_year,field,humanities/arts,0.003679486328,0.01048572452,-0.6806238191
+RIA,IA,cluster_call_year,field,humanities/history and archaeology,0.00220995865,0.002377074204,-0.01671155541
+RIA,IA,cluster_call_year,field,humanities/languages and literature,0.001360260304,0,0.1360260304
+RIA,IA,cluster_call_year,field,humanities/other humanities,0,0.002040390457,-0.2040390457
+RIA,IA,cluster_call_year,field,"humanities/philosophy, ethics and religion",0.001221057843,0.0009275873029,0.029347054
+RIA,IA,cluster_call_year,field,medical and health sciences/[unspecified second-level field],0.0002227518379,0,0.02227518379
+RIA,IA,cluster_call_year,field,medical and health sciences/basic medicine,0.008337743627,0.006471875766,0.1865867862
+RIA,IA,cluster_call_year,field,medical and health sciences/clinical medicine,0.008157841776,0.01111539024,-0.2957548468
+RIA,IA,cluster_call_year,field,medical and health sciences/health sciences,0.02344638048,0.01813622783,0.5310152656
+RIA,IA,cluster_call_year,field,medical and health sciences/medical biotechnology,0.002624490349,0.00193025573,0.06942346187
+RIA,IA,cluster_call_year,field,medical and health sciences/other medical sciences,0.0004708097928,0.001237820606,-0.07670108131
+RIA,IA,cluster_call_year,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,IA,cluster_call_year,field,natural sciences/biological sciences,0.05538766132,0.04316751511,1.222014621
+RIA,IA,cluster_call_year,field,natural sciences/chemical sciences,0.05750675874,0.05497509245,0.2531666287
+RIA,IA,cluster_call_year,field,natural sciences/computer and information sciences,0.1476092444,0.1443612312,0.324801319
+RIA,IA,cluster_call_year,field,natural sciences/earth and related environmental sciences,0.05259395198,0.04033625522,1.225769676
+RIA,IA,cluster_call_year,field,natural sciences/mathematics,0.008668342129,0.002267674263,0.6400667866
+RIA,IA,cluster_call_year,field,natural sciences/physical sciences,0.03893398376,0.02291172072,1.602226303
+RIA,IA,cluster_call_year,field,social sciences/[unspecified second-level field],0.003130622616,0.0007393535259,0.239126909
+RIA,IA,cluster_call_year,field,social sciences/economics and business,0.06903258783,0.1043163417,-3.528375387
+RIA,IA,cluster_call_year,field,social sciences/educational sciences,0.004639576337,0.0004430638669,0.419651247
+RIA,IA,cluster_call_year,field,social sciences/law,0.0137725919,0.00577632935,0.7996262547
+RIA,IA,cluster_call_year,field,social sciences/media and communications,0.0001670638784,0.0001823516999,-0.001528782145
+RIA,IA,cluster_call_year,field,social sciences/other social sciences,0.0006308889792,0,0.06308889792
+RIA,IA,cluster_call_year,field,social sciences/political sciences,0.02587612731,0.02677746218,-0.09013348641
+RIA,IA,cluster_call_year,field,social sciences/psychology,0.004039508324,0.003814461864,0.02250464595
+RIA,IA,cluster_call_year,field,social sciences/social geography,0.01777221209,0.01690480571,0.08674063819
+RIA,IA,cluster_call_year,field,social sciences/sociology,0.0549474805,0.05263110093,0.2316379572
+RIA,IA,start_year,domain,natural sciences,0.3418323309,0.2990911919,4.274113899
+RIA,IA,start_year,domain,engineering and technology,0.2612862102,0.3849819174,-12.36957073
+RIA,IA,start_year,domain,medical and health sciences,0.1226364761,0.02919369575,9.344278039
+RIA,IA,start_year,domain,agricultural sciences,0.04474927267,0.0608625226,-1.611324992
+RIA,IA,start_year,domain,social sciences,0.2142407828,0.2169679419,-0.2727159068
+RIA,IA,start_year,domain,humanities,0.01525492734,0.008902730454,0.635219689
+RIA,IA,start_year,field,agricultural sciences/[unspecified second-level field],0,0,0
+RIA,IA,start_year,field,agricultural sciences/agricultural biotechnology,0.001566744811,0.002188368731,-0.06216239193
+RIA,IA,start_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.03961554399,0.05477091631,-1.515537232
+RIA,IA,start_year,field,agricultural sciences/animal and dairy science,0.003236427617,0.002958588758,0.02778388587
+RIA,IA,start_year,field,agricultural sciences/other agricultural sciences,0,0.0004953173743,-0.04953173743
+RIA,IA,start_year,field,agricultural sciences/veterinary sciences,0.0003305562528,0.0004493314195,-0.01187751667
+RIA,IA,start_year,field,engineering and technology/chemical engineering,0.001773069308,0.004282111167,-0.250904186
+RIA,IA,start_year,field,engineering and technology/civil engineering,0.007254020277,0.01965283692,-1.239881665
+RIA,IA,start_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.07262552441,0.07752778638,-0.4902261967
+RIA,IA,start_year,field,engineering and technology/environmental biotechnology,0.002086514383,0.00176875308,0.03177613024
+RIA,IA,start_year,field,engineering and technology/environmental engineering,0.09677126273,0.1824051061,-8.563384335
+RIA,IA,start_year,field,engineering and technology/industrial biotechnology,0.006220403809,0.01457537062,-0.8354966808
+RIA,IA,start_year,field,engineering and technology/materials engineering,0.02085265745,0.02565169477,-0.4799037324
+RIA,IA,start_year,field,engineering and technology/mechanical engineering,0.03960118627,0.05044294454,-1.084175827
+RIA,IA,start_year,field,engineering and technology/medical engineering,0.003894107016,0.0007420987174,0.3152008299
+RIA,IA,start_year,field,engineering and technology/nanotechnology,0.006560761874,0.002401366218,0.4159395657
+RIA,IA,start_year,field,engineering and technology/other engineering and technologies,0.003646702629,0.005531848939,-0.1885146309
+RIA,IA,start_year,field,humanities/[unspecified second-level field],0.0001585406959,0,0.01585406959
+RIA,IA,start_year,field,humanities/arts,0.007010387539,0.005416383714,0.1594003825
+RIA,IA,start_year,field,humanities/history and archaeology,0.004021736183,0.001416758102,0.2604978081
+RIA,IA,start_year,field,humanities/languages and literature,0.002207719349,0,0.2207719349
+RIA,IA,start_year,field,humanities/other humanities,0.0002547914858,0.0008986628389,-0.06438713531
+RIA,IA,start_year,field,"humanities/philosophy, ethics and religion",0.001601752091,0.001170925799,0.04308262912
+RIA,IA,start_year,field,medical and health sciences/[unspecified second-level field],0.0001339630042,0,0.01339630042
+RIA,IA,start_year,field,medical and health sciences/basic medicine,0.03339789905,0.004596231544,2.88016675
+RIA,IA,start_year,field,medical and health sciences/clinical medicine,0.04006523549,0.007728728305,3.233650718
+RIA,IA,start_year,field,medical and health sciences/health sciences,0.04417398179,0.01347779237,3.069618942
+RIA,IA,start_year,field,medical and health sciences/medical biotechnology,0.004587950585,0.002049056496,0.2538894088
+RIA,IA,start_year,field,medical and health sciences/other medical sciences,0.0002774462178,0.001341887027,-0.106444081
+RIA,IA,start_year,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,IA,start_year,field,natural sciences/biological sciences,0.06521725887,0.04010455835,2.511270052
+RIA,IA,start_year,field,natural sciences/chemical sciences,0.04563522759,0.05109046513,-0.5455237533
+RIA,IA,start_year,field,natural sciences/computer and information sciences,0.1399964626,0.1285648465,1.143161616
+RIA,IA,start_year,field,natural sciences/earth and related environmental sciences,0.05094728889,0.05477764024,-0.383035135
+RIA,IA,start_year,field,natural sciences/mathematics,0.007101941428,0.001459475353,0.5642466075
+RIA,IA,start_year,field,natural sciences/physical sciences,0.03293415147,0.02309420636,0.9839945114
+RIA,IA,start_year,field,social sciences/[unspecified second-level field],0.0041213527,0.0009405114934,0.3180841207
+RIA,IA,start_year,field,social sciences/economics and business,0.06555610491,0.09808772122,-3.253161631
+RIA,IA,start_year,field,social sciences/educational sciences,0.007134758569,0.0004317460528,0.6703012516
+RIA,IA,start_year,field,social sciences/law,0.01025885327,0.007585803302,0.2673049964
+RIA,IA,start_year,field,social sciences/media and communications,0.001225135465,0.0001151322807,0.1110003184
+RIA,IA,start_year,field,social sciences/other social sciences,0.001491844701,0,0.1491844701
+RIA,IA,start_year,field,social sciences/political sciences,0.03504733841,0.02648809194,0.8559246468
+RIA,IA,start_year,field,social sciences/psychology,0.004161648175,0.002630829922,0.1530818254
+RIA,IA,start_year,field,social sciences/social geography,0.01870428234,0.02608829256,-0.738401022
+RIA,IA,start_year,field,social sciences/sociology,0.06653946429,0.05459981312,1.193965117
+RIA,CSA,masterCall,domain,natural sciences,0.3177417588,0.2089228606,10.88188981
+RIA,CSA,masterCall,domain,engineering and technology,0.290558189,0.1760660453,11.44921437
+RIA,CSA,masterCall,domain,medical and health sciences,0.0341674123,0.003095470837,3.107194147
+RIA,CSA,masterCall,domain,agricultural sciences,0.1046229835,0.2108234375,-10.62004539
+RIA,CSA,masterCall,domain,social sciences,0.2349526671,0.3943717556,-15.94190885
+RIA,CSA,masterCall,domain,humanities,0.01795698925,0.006720430108,1.123655914
+RIA,CSA,masterCall,field,agricultural sciences/[unspecified second-level field],0,0,0
+RIA,CSA,masterCall,field,agricultural sciences/agricultural biotechnology,0,0,0
+RIA,CSA,masterCall,field,"agricultural sciences/agriculture, forestry, and fisheries",0.09959652852,0.1699267918,-7.033026329
+RIA,CSA,masterCall,field,agricultural sciences/animal and dairy science,0.005026455026,0.04089664567,-3.587019064
+RIA,CSA,masterCall,field,agricultural sciences/other agricultural sciences,0,0,0
+RIA,CSA,masterCall,field,agricultural sciences/veterinary sciences,0,0,0
+RIA,CSA,masterCall,field,engineering and technology/chemical engineering,0.001344086022,0,0.1344086022
+RIA,CSA,masterCall,field,engineering and technology/civil engineering,0.0009796893668,0.01008064516,-0.9100955795
+RIA,CSA,masterCall,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.04789672842,0.03023944644,1.765728199
+RIA,CSA,masterCall,field,engineering and technology/environmental biotechnology,0.004256272401,0.003783353246,0.04729191557
+RIA,CSA,masterCall,field,engineering and technology/environmental engineering,0.165060916,0.1069524072,5.810850871
+RIA,CSA,masterCall,field,engineering and technology/industrial biotechnology,0.001493428913,0.0145609319,-1.306750299
+RIA,CSA,masterCall,field,engineering and technology/materials engineering,0.02479091995,0.004143672602,2.064724735
+RIA,CSA,masterCall,field,engineering and technology/mechanical engineering,0.03846374653,0,3.846374653
+RIA,CSA,masterCall,field,engineering and technology/medical engineering,0,0,0
+RIA,CSA,masterCall,field,engineering and technology/nanotechnology,0.006272401434,0,0.6272401434
+RIA,CSA,masterCall,field,engineering and technology/other engineering and technologies,0,0.006305588743,-0.6305588743
+RIA,CSA,masterCall,field,humanities/[unspecified second-level field],0,0,0
+RIA,CSA,masterCall,field,humanities/arts,0.008649940263,0,0.8649940263
+RIA,CSA,masterCall,field,humanities/history and archaeology,0.005878136201,0.006720430108,-0.08422939068
+RIA,CSA,masterCall,field,humanities/languages and literature,0,0,0
+RIA,CSA,masterCall,field,humanities/other humanities,0,0,0
+RIA,CSA,masterCall,field,"humanities/philosophy, ethics and religion",0.003428912784,0,0.3428912784
+RIA,CSA,masterCall,field,medical and health sciences/[unspecified second-level field],0,0,0
+RIA,CSA,masterCall,field,medical and health sciences/basic medicine,0.004314350192,0,0.4314350192
+RIA,CSA,masterCall,field,medical and health sciences/clinical medicine,0,0,0
+RIA,CSA,masterCall,field,medical and health sciences/health sciences,0.02104183153,0.003095470837,1.794636069
+RIA,CSA,masterCall,field,medical and health sciences/medical biotechnology,0.008811230585,0,0.8811230585
+RIA,CSA,masterCall,field,medical and health sciences/other medical sciences,0,0,0
+RIA,CSA,masterCall,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,CSA,masterCall,field,natural sciences/biological sciences,0.0491622575,0.07533116194,-2.616890444
+RIA,CSA,masterCall,field,natural sciences/chemical sciences,0.06978046595,0.01496823069,5.481223526
+RIA,CSA,masterCall,field,natural sciences/computer and information sciences,0.1445311905,0.07775275799,6.677843247
+RIA,CSA,masterCall,field,natural sciences/earth and related environmental sciences,0.04684849002,0.03498825945,1.186023057
+RIA,CSA,masterCall,field,natural sciences/mathematics,0,0.002522235497,-0.2522235497
+RIA,CSA,masterCall,field,natural sciences/physical sciences,0.007419354839,0.003360215054,0.4059139785
+RIA,CSA,masterCall,field,social sciences/[unspecified second-level field],0.006810035842,0,0.6810035842
+RIA,CSA,masterCall,field,social sciences/economics and business,0.1124895223,0.1769635106,-6.447398833
+RIA,CSA,masterCall,field,social sciences/educational sciences,0,0.001871211116,-0.1871211116
+RIA,CSA,masterCall,field,social sciences/law,0.01574273198,0,1.574273198
+RIA,CSA,masterCall,field,social sciences/media and communications,0.00146953405,0.001031823612,0.04377104377
+RIA,CSA,masterCall,field,social sciences/other social sciences,0,0.01302601885,-1.302601885
+RIA,CSA,masterCall,field,social sciences/political sciences,0.02845932443,0.05215476147,-2.369543705
+RIA,CSA,masterCall,field,social sciences/psychology,0.002893269614,0.001031823612,0.1861446001
+RIA,CSA,masterCall,field,social sciences/social geography,0.003367003367,0.001261117749,0.2105885618
+RIA,CSA,masterCall,field,social sciences/sociology,0.06372124557,0.1470314886,-8.331024301
+RIA,CSA,cluster_call_year,domain,natural sciences,0.3583728673,0.2484218551,10.99510122
+RIA,CSA,cluster_call_year,domain,engineering and technology,0.3395273553,0.2250930355,11.44343198
+RIA,CSA,cluster_call_year,domain,medical and health sciences,0.03486518131,0.02204795816,1.281722315
+RIA,CSA,cluster_call_year,domain,agricultural sciences,0.0931700847,0.118496019,-2.532593434
+RIA,CSA,cluster_call_year,domain,social sciences,0.1675322272,0.362236422,-19.47041948
+RIA,CSA,cluster_call_year,domain,humanities,0.006532284152,0.02370471026,-1.717242611
+RIA,CSA,cluster_call_year,field,agricultural sciences/[unspecified second-level field],0,0,0
+RIA,CSA,cluster_call_year,field,agricultural sciences/agricultural biotechnology,0.001641325808,0,0.1641325808
+RIA,CSA,cluster_call_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.08305368349,0.09583098866,-1.277730518
+RIA,CSA,cluster_call_year,field,agricultural sciences/animal and dairy science,0.007844971146,0.02266503037,-1.482005923
+RIA,CSA,cluster_call_year,field,agricultural sciences/other agricultural sciences,0,0,0
+RIA,CSA,cluster_call_year,field,agricultural sciences/veterinary sciences,0.0006301042536,0,0.06301042536
+RIA,CSA,cluster_call_year,field,engineering and technology/chemical engineering,0.003432358453,0,0.3432358453
+RIA,CSA,cluster_call_year,field,engineering and technology/civil engineering,0.006037943322,0.01768999013,-1.165204681
+RIA,CSA,cluster_call_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.08424109564,0.03116525735,5.307583828
+RIA,CSA,cluster_call_year,field,engineering and technology/environmental biotechnology,0.003163364393,0.001180173092,0.1983191301
+RIA,CSA,cluster_call_year,field,engineering and technology/environmental engineering,0.1387719972,0.155746439,-1.697444176
+RIA,CSA,cluster_call_year,field,engineering and technology/industrial biotechnology,0.008136238598,0.01070779255,-0.2571553947
+RIA,CSA,cluster_call_year,field,engineering and technology/materials engineering,0.0273175082,0.001379558461,2.593794974
+RIA,CSA,cluster_call_year,field,engineering and technology/mechanical engineering,0.05580961358,0.00394265233,5.186696125
+RIA,CSA,cluster_call_year,field,engineering and technology/medical engineering,0.0004731182796,0,0.04731182796
+RIA,CSA,cluster_call_year,field,engineering and technology/nanotechnology,0.006689399687,0.001314217443,0.5375182244
+RIA,CSA,cluster_call_year,field,engineering and technology/other engineering and technologies,0.005454717959,0.001966955153,0.3487762806
+RIA,CSA,cluster_call_year,field,humanities/[unspecified second-level field],0,0,0
+RIA,CSA,cluster_call_year,field,humanities/arts,0.002855374459,0.01445639188,-1.160101742
+RIA,CSA,cluster_call_year,field,humanities/history and archaeology,0.002742252082,0.00233259373,0.04096583517
+RIA,CSA,cluster_call_year,field,humanities/languages and literature,0,0,0
+RIA,CSA,cluster_call_year,field,humanities/other humanities,0,0,0
+RIA,CSA,cluster_call_year,field,"humanities/philosophy, ethics and religion",0.0009346576106,0.006915724658,-0.5981067047
+RIA,CSA,cluster_call_year,field,medical and health sciences/[unspecified second-level field],0.0003244004526,0,0.03244004526
+RIA,CSA,cluster_call_year,field,medical and health sciences/basic medicine,0.00512392086,0,0.512392086
+RIA,CSA,cluster_call_year,field,medical and health sciences/clinical medicine,0.002728723908,0,0.2728723908
+RIA,CSA,cluster_call_year,field,medical and health sciences/health sciences,0.0242253393,0.02204795816,0.2177381135
+RIA,CSA,cluster_call_year,field,medical and health sciences/medical biotechnology,0.002462796796,0,0.2462796796
+RIA,CSA,cluster_call_year,field,medical and health sciences/other medical sciences,0,0,0
+RIA,CSA,cluster_call_year,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,CSA,cluster_call_year,field,natural sciences/biological sciences,0.06376896747,0.08283594161,-1.906697414
+RIA,CSA,cluster_call_year,field,natural sciences/chemical sciences,0.06342905071,0.0350938527,2.833519802
+RIA,CSA,cluster_call_year,field,natural sciences/computer and information sciences,0.1190301186,0.07264506821,4.638505041
+RIA,CSA,cluster_call_year,field,natural sciences/earth and related environmental sciences,0.06074177436,0.04843839492,1.230337944
+RIA,CSA,cluster_call_year,field,natural sciences/mathematics,0.00815365549,0.0007867820614,0.7366873429
+RIA,CSA,cluster_call_year,field,natural sciences/physical sciences,0.04324930064,0.008621815564,3.462748508
+RIA,CSA,cluster_call_year,field,social sciences/[unspecified second-level field],0.003673697701,0,0.3673697701
+RIA,CSA,cluster_call_year,field,social sciences/economics and business,0.07427030231,0.2246099304,-15.03396281
+RIA,CSA,cluster_call_year,field,social sciences/educational sciences,0.001638785576,0.00494852667,-0.3309741095
+RIA,CSA,cluster_call_year,field,social sciences/law,0.004296956576,0.001712465153,0.2584491423
+RIA,CSA,cluster_call_year,field,social sciences/media and communications,0.0002433003394,0.0006571087216,-0.04138083822
+RIA,CSA,cluster_call_year,field,social sciences/other social sciences,0.0009324529799,0.006489911289,-0.5557458309
+RIA,CSA,cluster_call_year,field,social sciences/political sciences,0.0167614136,0.04256338644,-2.580197284
+RIA,CSA,cluster_call_year,field,social sciences/psychology,0.002072211189,0.0006571087216,0.1415102468
+RIA,CSA,cluster_call_year,field,social sciences/social geography,0.01786456599,0.0003933910307,1.747117496
+RIA,CSA,cluster_call_year,field,social sciences/sociology,0.04577854097,0.0802045936,-3.442605263
+RIA,CSA,start_year,domain,natural sciences,0.3429089308,0.2897047018,5.320422905
+RIA,CSA,start_year,domain,engineering and technology,0.2614333722,0.1668285658,9.460480636
+RIA,CSA,start_year,domain,medical and health sciences,0.1220934886,0.1276476517,-0.555416312
+RIA,CSA,start_year,domain,agricultural sciences,0.04484219578,0.06876403073,-2.392183495
+RIA,CSA,start_year,domain,social sciences,0.2135490915,0.3143120345,-10.07629429
+RIA,CSA,start_year,domain,humanities,0.01517292103,0.03274301542,-1.75700944
+RIA,CSA,start_year,field,agricultural sciences/[unspecified second-level field],0,0.0006028457611,-0.06028457611
+RIA,CSA,start_year,field,agricultural sciences/agricultural biotechnology,0.001528754913,0.0006028457611,0.09259091517
+RIA,CSA,start_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.03975062375,0.05680098158,-1.705035783
+RIA,CSA,start_year,field,agricultural sciences/animal and dairy science,0.0032398719,0.01075735763,-0.7517485731
+RIA,CSA,start_year,field,agricultural sciences/other agricultural sciences,0,0,0
+RIA,CSA,start_year,field,agricultural sciences/veterinary sciences,0.0003229452226,0,0.03229452226
+RIA,CSA,start_year,field,engineering and technology/chemical engineering,0.00187269769,0.001097161926,0.07755357649
+RIA,CSA,start_year,field,engineering and technology/civil engineering,0.007051153698,0.006210089425,0.08410642736
+RIA,CSA,start_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.07247521626,0.03397424833,3.850096793
+RIA,CSA,start_year,field,engineering and technology/environmental biotechnology,0.002146497275,0.001097161926,0.1049335349
+RIA,CSA,start_year,field,engineering and technology/environmental engineering,0.09674182031,0.071307201,2.543461931
+RIA,CSA,start_year,field,engineering and technology/industrial biotechnology,0.006249183189,0.009684889831,-0.3435706642
+RIA,CSA,start_year,field,engineering and technology/materials engineering,0.02103764425,0.01410274126,0.6934902992
+RIA,CSA,start_year,field,engineering and technology/mechanical engineering,0.03979012625,0.01506825811,2.472186813
+RIA,CSA,start_year,field,engineering and technology/medical engineering,0.003963779793,0.002025808492,0.1937971301
+RIA,CSA,start_year,field,engineering and technology/nanotechnology,0.006583984608,0.006197376018,0.03866085905
+RIA,CSA,start_year,field,engineering and technology/other engineering and technologies,0.003521268875,0.006063629513,-0.2542360638
+RIA,CSA,start_year,field,humanities/[unspecified second-level field],0.00014408344,0,0.014408344
+RIA,CSA,start_year,field,humanities/arts,0.007034700171,0.01051858143,-0.3483881258
+RIA,CSA,start_year,field,humanities/history and archaeology,0.004008201785,0.009781725685,-0.57735239
+RIA,CSA,start_year,field,humanities/languages and literature,0.002104545605,0.00465578666,-0.2551241055
+RIA,CSA,start_year,field,humanities/other humanities,0.0002836149326,0.001850667753,-0.156705282
+RIA,CSA,start_year,field,"humanities/philosophy, ethics and religion",0.001597775091,0.005936253895,-0.4338478804
+RIA,CSA,start_year,field,medical and health sciences/[unspecified second-level field],0.0001532332642,0,0.01532332642
+RIA,CSA,start_year,field,medical and health sciences/basic medicine,0.03268228224,0.03290734005,-0.02250578064
+RIA,CSA,start_year,field,medical and health sciences/clinical medicine,0.04030350244,0.04332234866,-0.3018846228
+RIA,CSA,start_year,field,medical and health sciences/health sciences,0.04401463557,0.04034683692,0.3667798658
+RIA,CSA,start_year,field,medical and health sciences/medical biotechnology,0.00468768909,0.01107112612,-0.6383437028
+RIA,CSA,start_year,field,medical and health sciences/other medical sciences,0.0002521460199,0,0.02521460199
+RIA,CSA,start_year,field,natural sciences/[unspecified second-level field],0,0,0
+RIA,CSA,start_year,field,natural sciences/biological sciences,0.06486379553,0.1075061547,-4.264235922
+RIA,CSA,start_year,field,natural sciences/chemical sciences,0.0463514118,0.02187225487,2.447915693
+RIA,CSA,start_year,field,natural sciences/computer and information sciences,0.140706986,0.08299871316,5.770827284
+RIA,CSA,start_year,field,natural sciences/earth and related environmental sciences,0.0508273963,0.03681950875,1.400788755
+RIA,CSA,start_year,field,natural sciences/mathematics,0.007199823506,0.001329874582,0.5869948924
+RIA,CSA,start_year,field,natural sciences/physical sciences,0.03295951769,0.03917819567,-0.6218677976
+RIA,CSA,start_year,field,social sciences/[unspecified second-level field],0.00401183972,0,0.401183972
+RIA,CSA,start_year,field,social sciences/economics and business,0.06569371216,0.1540451872,-8.835147499
+RIA,CSA,start_year,field,social sciences/educational sciences,0.007069101719,0.01093658912,-0.3867487402
+RIA,CSA,start_year,field,social sciences/law,0.01016990373,0.009015110041,0.1154793688
+RIA,CSA,start_year,field,social sciences/media and communications,0.001286561974,0.0006852323317,0.06013296425
+RIA,CSA,start_year,field,social sciences/other social sciences,0.001591331481,0.005122968833,-0.3531637352
+RIA,CSA,start_year,field,social sciences/political sciences,0.0347591205,0.03987925811,-0.5120137611
+RIA,CSA,start_year,field,social sciences/psychology,0.00421351351,0.002779309346,0.1434204163
+RIA,CSA,start_year,field,social sciences/social geography,0.01863773323,0.002695047725,1.59426855
+RIA,CSA,start_year,field,social sciences/sociology,0.06611627352,0.08915333181,-2.30370583
+IA,CSA,masterCall,domain,natural sciences,0.3191651148,0.1966325264,12.25325885
+IA,CSA,masterCall,domain,engineering and technology,0.3463376785,0.244932717,10.14049614
+IA,CSA,masterCall,domain,medical and health sciences,0.003910614525,0,0.3910614525
+IA,CSA,masterCall,domain,agricultural sciences,0.05533829919,0.148483085,-9.314478585
+IA,CSA,masterCall,domain,social sciences,0.2681719429,0.4052961781,-13.71242352
+IA,CSA,masterCall,domain,humanities,0.007076350093,0.004655493482,0.2420856611
+IA,CSA,masterCall,field,agricultural sciences/[unspecified second-level field],0,0,0
+IA,CSA,masterCall,field,agricultural sciences/agricultural biotechnology,0.005819366853,0,0.5819366853
+IA,CSA,masterCall,field,"agricultural sciences/agriculture, forestry, and fisheries",0.04641527002,0.1313683271,-8.495305711
+IA,CSA,masterCall,field,agricultural sciences/animal and dairy science,0.003103662322,0.01711475791,-1.401109559
+IA,CSA,masterCall,field,agricultural sciences/other agricultural sciences,0,0,0
+IA,CSA,masterCall,field,agricultural sciences/veterinary sciences,0,0,0
+IA,CSA,masterCall,field,engineering and technology/chemical engineering,0.004965859714,0,0.4965859714
+IA,CSA,masterCall,field,engineering and technology/civil engineering,0.005431409063,0.01833100559,-1.289959652
+IA,CSA,masterCall,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.08989757914,0.02065293296,6.924464618
+IA,CSA,masterCall,field,engineering and technology/environmental biotechnology,0,0,0
+IA,CSA,masterCall,field,engineering and technology/environmental engineering,0.1609326505,0.1824828744,-2.155022391
+IA,CSA,masterCall,field,engineering and technology/industrial biotechnology,0.01409062694,0.01513035382,-0.1039726878
+IA,CSA,masterCall,field,engineering and technology/materials engineering,0.01986343886,0.002128225592,1.773521327
+IA,CSA,masterCall,field,engineering and technology/mechanical engineering,0.04184512725,0,4.184512725
+IA,CSA,masterCall,field,engineering and technology/medical engineering,0,0,0
+IA,CSA,masterCall,field,engineering and technology/nanotechnology,0,0,0
+IA,CSA,masterCall,field,engineering and technology/other engineering and technologies,0.009310986965,0.006207324643,0.3103662322
+IA,CSA,masterCall,field,humanities/[unspecified second-level field],0,0,0
+IA,CSA,masterCall,field,humanities/arts,0.007076350093,0,0.7076350093
+IA,CSA,masterCall,field,humanities/history and archaeology,0,0.004655493482,-0.4655493482
+IA,CSA,masterCall,field,humanities/languages and literature,0,0,0
+IA,CSA,masterCall,field,humanities/other humanities,0,0,0
+IA,CSA,masterCall,field,"humanities/philosophy, ethics and religion",0,0,0
+IA,CSA,masterCall,field,medical and health sciences/[unspecified second-level field],0,0,0
+IA,CSA,masterCall,field,medical and health sciences/basic medicine,0,0,0
+IA,CSA,masterCall,field,medical and health sciences/clinical medicine,0,0,0
+IA,CSA,masterCall,field,medical and health sciences/health sciences,0.003910614525,0,0.3910614525
+IA,CSA,masterCall,field,medical and health sciences/medical biotechnology,0,0,0
+IA,CSA,masterCall,field,medical and health sciences/other medical sciences,0,0,0
+IA,CSA,masterCall,field,natural sciences/[unspecified second-level field],0,0,0
+IA,CSA,masterCall,field,natural sciences/biological sciences,0.0349886199,0.06139930833,-2.641068842
+IA,CSA,masterCall,field,natural sciences/chemical sciences,0.05856610801,0.01833100559,4.023510242
+IA,CSA,masterCall,field,natural sciences/computer and information sciences,0.1730757294,0.06040170258,11.26740268
+IA,CSA,masterCall,field,natural sciences/earth and related environmental sciences,0.03419718601,0.04728651237,-1.308932636
+IA,CSA,masterCall,field,natural sciences/mathematics,0.002715704531,0.003103662322,-0.03879577902
+IA,CSA,masterCall,field,natural sciences/physical sciences,0.01562176702,0.006110335196,0.9511431823
+IA,CSA,masterCall,field,social sciences/[unspecified second-level field],0,0,0
+IA,CSA,masterCall,field,social sciences/economics and business,0.1617706394,0.2190876156,-5.731697629
+IA,CSA,masterCall,field,social sciences/educational sciences,0,0.002501034554,-0.2501034554
+IA,CSA,masterCall,field,social sciences/law,0,0,0
+IA,CSA,masterCall,field,social sciences/media and communications,0,0,0
+IA,CSA,masterCall,field,social sciences/other social sciences,0,0.009310986965,-0.9310986965
+IA,CSA,masterCall,field,social sciences/political sciences,0.04003724395,0.04680904718,-0.6771803228
+IA,CSA,masterCall,field,social sciences/psychology,0,0,0
+IA,CSA,masterCall,field,social sciences/social geography,0.01161545624,0.001551831161,1.006362508
+IA,CSA,masterCall,field,social sciences/sociology,0.05474860335,0.1260356626,-7.128705921
+IA,CSA,cluster_call_year,domain,natural sciences,0.2929068443,0.2403475996,5.255924473
+IA,CSA,cluster_call_year,domain,engineering and technology,0.3849180012,0.2416062341,14.3311767
+IA,CSA,cluster_call_year,domain,medical and health sciences,0.0273100964,0.01961598795,0.7694108447
+IA,CSA,cluster_call_year,domain,agricultural sciences,0.07792792523,0.1157775594,-3.784963412
+IA,CSA,cluster_call_year,domain,social sciences,0.214904279,0.3610345642,-14.61302852
+IA,CSA,cluster_call_year,domain,humanities,0.002032853883,0.0216180548,-1.958520092
+IA,CSA,cluster_call_year,field,agricultural sciences/[unspecified second-level field],0,0,0
+IA,CSA,cluster_call_year,field,agricultural sciences/agricultural biotechnology,0.00418116645,0,0.418116645
+IA,CSA,cluster_call_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.06809381078,0.09454273366,-2.644892288
+IA,CSA,cluster_call_year,field,agricultural sciences/animal and dairy science,0.003252689318,0.0212348257,-1.798213638
+IA,CSA,cluster_call_year,field,agricultural sciences/other agricultural sciences,0.00143020595,0,0.143020595
+IA,CSA,cluster_call_year,field,agricultural sciences/veterinary sciences,0.0009700527311,0,0.09700527311
+IA,CSA,cluster_call_year,field,engineering and technology/chemical engineering,0.00215084039,0,0.215084039
+IA,CSA,cluster_call_year,field,engineering and technology/civil engineering,0.02252494432,0.01724123636,0.5283707964
+IA,CSA,cluster_call_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.08320151423,0.03586017191,4.734134233
+IA,CSA,cluster_call_year,field,engineering and technology/environmental biotechnology,0.001979199058,0.001158117989,0.08210810696
+IA,CSA,cluster_call_year,field,engineering and technology/environmental engineering,0.187069018,0.1666660167,2.040300129
+IA,CSA,cluster_call_year,field,engineering and technology/industrial biotechnology,0.0144849258,0.01147362736,0.3011298438
+IA,CSA,cluster_call_year,field,engineering and technology/materials engineering,0.02856059464,0.001248813976,2.731178066
+IA,CSA,cluster_call_year,field,engineering and technology/mechanical engineering,0.03416715798,0.004958047292,2.920911069
+IA,CSA,cluster_call_year,field,engineering and technology/medical engineering,0.0002103244044,0,0.02103244044
+IA,CSA,cluster_call_year,field,engineering and technology/nanotechnology,0.00298895363,0.001070005933,0.1918947697
+IA,CSA,cluster_call_year,field,engineering and technology/other engineering and technologies,0.007580528754,0.001930196648,0.5650332106
+IA,CSA,cluster_call_year,field,humanities/[unspecified second-level field],0,0,0
+IA,CSA,cluster_call_year,field,humanities/arts,0.001418911817,0.01177006526,-1.035115344
+IA,CSA,cluster_call_year,field,humanities/history and archaeology,0,0.002124877411,-0.2124877411
+IA,CSA,cluster_call_year,field,humanities/languages and literature,0,0,0
+IA,CSA,cluster_call_year,field,humanities/other humanities,0,0,0
+IA,CSA,cluster_call_year,field,"humanities/philosophy, ethics and religion",0.0006139420662,0.007723112128,-0.7109170062
+IA,CSA,cluster_call_year,field,medical and health sciences/[unspecified second-level field],0,0,0
+IA,CSA,cluster_call_year,field,medical and health sciences/basic medicine,0.005987860436,0,0.5987860436
+IA,CSA,cluster_call_year,field,medical and health sciences/clinical medicine,0.00580458835,0,0.580458835
+IA,CSA,cluster_call_year,field,medical and health sciences/health sciences,0.01298849809,0.01961598795,-0.6627489862
+IA,CSA,cluster_call_year,field,medical and health sciences/medical biotechnology,0.002529149523,0,0.2529149523
+IA,CSA,cluster_call_year,field,medical and health sciences/other medical sciences,0,0,0
+IA,CSA,cluster_call_year,field,natural sciences/[unspecified second-level field],0,0,0
+IA,CSA,cluster_call_year,field,natural sciences/biological sciences,0.04802886803,0.07998446695,-3.195559892
+IA,CSA,cluster_call_year,field,natural sciences/chemical sciences,0.05720691625,0.03977038532,1.743653093
+IA,CSA,cluster_call_year,field,natural sciences/computer and information sciences,0.1145613502,0.06396761758,5.059373259
+IA,CSA,cluster_call_year,field,natural sciences/earth and related environmental sciences,0.05026233533,0.04851231426,0.1750021068
+IA,CSA,cluster_call_year,field,natural sciences/mathematics,0.001178244423,0.000772078659,0.04061657636
+IA,CSA,cluster_call_year,field,natural sciences/physical sciences,0.02166913014,0.007340736845,1.43283933
+IA,CSA,cluster_call_year,field,social sciences/[unspecified second-level field],0.0006112661045,0,0.06112661045
+IA,CSA,cluster_call_year,field,social sciences/economics and business,0.1193328233,0.2235567557,-10.42239324
+IA,CSA,cluster_call_year,field,social sciences/educational sciences,0,0.004536155916,-0.4536155916
+IA,CSA,cluster_call_year,field,social sciences/law,0.002443661787,0.002097635393,0.0346026394
+IA,CSA,cluster_call_year,field,social sciences/media and communications,0.0002334558399,0.0008263412154,-0.05928853755
+IA,CSA,cluster_call_year,field,social sciences/other social sciences,0,0.006184491806,-0.6184491806
+IA,CSA,cluster_call_year,field,social sciences/political sciences,0.02050693673,0.04396203178,-2.345509505
+IA,CSA,cluster_call_year,field,social sciences/psychology,0.003954384174,0.0008263412154,0.3128042958
+IA,CSA,cluster_call_year,field,social sciences/social geography,0.01685758978,0.0003860393295,1.647155045
+IA,CSA,cluster_call_year,field,social sciences/sociology,0.05096416129,0.07865877179,-2.76946105
+IA,CSA,start_year,domain,natural sciences,0.2997518643,0.2898055062,0.9946358101
+IA,CSA,start_year,domain,engineering and technology,0.3835610027,0.1668338309,21.67271719
+IA,CSA,start_year,domain,medical and health sciences,0.02900899459,0.1269214878,-9.791249324
+IA,CSA,start_year,domain,agricultural sciences,0.06038718021,0.06883159568,-0.844441547
+IA,CSA,start_year,domain,social sciences,0.2187035959,0.3147875556,-9.60839597
+IA,CSA,start_year,domain,humanities,0.008587362272,0.03282002383,-2.423266156
+IA,CSA,start_year,field,agricultural sciences/[unspecified second-level field],0,0.0005801048486,-0.05801048486
+IA,CSA,start_year,field,agricultural sciences/agricultural biotechnology,0.002296539118,0.0005801048486,0.1716434269
+IA,CSA,start_year,field,"agricultural sciences/agriculture, forestry, and fisheries",0.05425411263,0.05701713691,-0.2763024279
+IA,CSA,start_year,field,agricultural sciences/animal and dairy science,0.002938980138,0.01065424907,-0.7715268931
+IA,CSA,start_year,field,agricultural sciences/other agricultural sciences,0.000466336936,0,0.0466336936
+IA,CSA,start_year,field,agricultural sciences/veterinary sciences,0.0004312113825,0,0.04312113825
+IA,CSA,start_year,field,engineering and technology/chemical engineering,0.004397657709,0.001128261524,0.3269396185
+IA,CSA,start_year,field,engineering and technology/civil engineering,0.01920984673,0.006398258459,1.281158827
+IA,CSA,start_year,field,"engineering and technology/electrical engineering, electronic engineering, information engineering",0.07891930336,0.03368176531,4.523753804
+IA,CSA,start_year,field,engineering and technology/environmental biotechnology,0.001799046027,0.001128261524,0.06707845027
+IA,CSA,start_year,field,engineering and technology/environmental engineering,0.1809488118,0.07171345592,10.92353559
+IA,CSA,start_year,field,engineering and technology/industrial biotechnology,0.01414633404,0.009519632347,0.4626701693
+IA,CSA,start_year,field,engineering and technology/materials engineering,0.02573955514,0.0139832419,1.175631324
+IA,CSA,start_year,field,engineering and technology/mechanical engineering,0.04964840078,0.01501237151,3.463602927
+IA,CSA,start_year,field,engineering and technology/medical engineering,0.0007061683913,0.001997225752,-0.1291057361
+IA,CSA,start_year,field,engineering and technology/nanotechnology,0.00241394817,0.006197404316,-0.3783456146
+IA,CSA,start_year,field,engineering and technology/other engineering and technologies,0.005631930611,0.006073952316,-0.04420217059
+IA,CSA,start_year,field,humanities/[unspecified second-level field],0,0,0
+IA,CSA,start_year,field,humanities/arts,0.005255634059,0.01064675167,-0.5391117612
+IA,CSA,start_year,field,humanities/history and archaeology,0.001360215439,0.009742470038,-0.8382254599
+IA,CSA,start_year,field,humanities/languages and literature,0,0.00455864753,-0.455864753
+IA,CSA,start_year,field,humanities/other humanities,0.0008624227649,0.001883263032,-0.1020840267
+IA,CSA,start_year,field,"humanities/philosophy, ethics and religion",0.001109090009,0.00598889156,-0.487980155
+IA,CSA,start_year,field,medical and health sciences/[unspecified second-level field],0,0,0
+IA,CSA,start_year,field,medical and health sciences/basic medicine,0.004626334989,0.03235237829,-2.77260433
+IA,CSA,start_year,field,medical and health sciences/clinical medicine,0.007620869499,0.04296047379,-3.533960429
+IA,CSA,start_year,field,medical and health sciences/health sciences,0.01328720065,0.04045557756,-2.716837691
+IA,CSA,start_year,field,medical and health sciences/medical biotechnology,0.002132536846,0.0111530582,-0.9020521352
+IA,CSA,start_year,field,medical and health sciences/other medical sciences,0.001342052607,0,0.1342052607
+IA,CSA,start_year,field,natural sciences/[unspecified second-level field],0,0,0
+IA,CSA,start_year,field,natural sciences/biological sciences,0.04041749045,0.1073375685,-6.692007806
+IA,CSA,start_year,field,natural sciences/chemical sciences,0.05083732913,0.02196088163,2.88764475
+IA,CSA,start_year,field,natural sciences/computer and information sciences,0.1295427741,0.08295417474,4.658859939
+IA,CSA,start_year,field,natural sciences/earth and related environmental sciences,0.05423608535,0.0368726694,1.736341595
+IA,CSA,start_year,field,natural sciences/mathematics,0.001433443184,0.001320885416,0.01125577674
+IA,CSA,start_year,field,natural sciences/physical sciences,0.02328474208,0.03935932653,-1.607458445
+IA,CSA,start_year,field,social sciences/[unspecified second-level field],0.0009691663625,0,0.09691663625
+IA,CSA,start_year,field,social sciences/economics and business,0.09900667848,0.1548385568,-5.583187828
+IA,CSA,start_year,field,social sciences/educational sciences,0.0004148272284,0.01086643593,-1.04516087
+IA,CSA,start_year,field,social sciences/law,0.007395095152,0.009025100353,-0.1630005201
+IA,CSA,start_year,field,social sciences/media and communications,0.0001106205942,0.0006975056818,-0.05868850875
+IA,CSA,start_year,field,social sciences/other social sciences,0,0.005097449214,-0.5097449214
+IA,CSA,start_year,field,social sciences/political sciences,0.0266924756,0.03968062663,-1.298815102
+IA,CSA,start_year,field,social sciences/psychology,0.002835038224,0.002755315722,0.00797225026
+IA,CSA,start_year,field,social sciences/social geography,0.02615769538,0.002839145609,2.331854977
+IA,CSA,start_year,field,social sciences/sociology,0.05512199884,0.08898741967,-3.386542083

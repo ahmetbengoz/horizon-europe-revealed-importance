@@ -1,0 +1,18 @@
+{
+  "version": "4.0.0",
+  "seed": 20261104,
+  "primary_start_years": [2021, 2025],
+  "primary_theme_allocation": "equal domains then equal distinct second-level fields within domain",
+  "primary_comparison": ["RIA", "IA"],
+  "primary_context": "shared masterCall among Horizon Europe cluster calls, including HLTH as cluster 1",
+  "primary_min_projects_per_family_per_call": 5,
+  "primary_min_classified_per_family_per_call": 5,
+  "coarse_context": "cluster x call year",
+  "coarse_min_projects_per_family_per_cell": 10,
+  "coarse_min_classified_per_family_per_cell": 5,
+  "primary_random_allocation_replicates": 2000,
+  "random_allocation_interpretation": "within each shared call, reassign observed theme vectors to action labels with classified group sizes fixed; this is a finite-cell reference conditional on recorded annotations, not a causal test or a population confidence interval",
+  "missing_classification": "exclude from conditional theme distributions and report coverage plus worst-case marginal bounds; never encode as no-theme zero vectors",
+  "program_rule_interpretation": "documented design context only; no compliance, causal impact or programme effectiveness test",
+  "no_instrument_prediction_models": true
+}

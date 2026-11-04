@@ -1,0 +1,16 @@
+{
+  "source_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+  "retrieved_utc_date": "2026-11-04",
+  "source_http_last_modified_utc": "2026-10-08T15:43:14Z",
+  "csv_member_date": "2026-10-05",
+  "archive_sha256": "b9919057b77e897a884bbbd82005db1e25defd56f7c7be9e97d6ef9495ace6c4",
+  "archive_bytes": 37509664,
+  "project_csv_sha256": "fe543fc78c1e87fef39f2d27872c0c932a3b590023a4e01eeea3e3566a4c5613",
+  "raw_projects_n": 23954,
+  "primary_horizon_only_cohort_n": 17809,
+  "primary_start_years": [2021, 2025],
+  "primary_classified_projects_n": 14804,
+  "raw_data_redistributed": false,
+  "source_is_mutable": true,
+  "replay_requires_matching_archive": true
+}

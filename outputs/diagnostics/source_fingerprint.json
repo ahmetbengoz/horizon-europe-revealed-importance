@@ -1,0 +1,90 @@
+{
+  "source_url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+  "archive_sha256": "b9919057b77e897a884bbbd82005db1e25defd56f7c7be9e97d6ef9495ace6c4",
+  "archive_bytes": 37509664,
+  "raw_projects_n": 23954,
+  "raw_project_columns_n": 22,
+  "raw_unique_project_ids_n": 23954,
+  "repaired_project_records_n": 198,
+  "member_dates": {
+    "organization.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      40
+    ],
+    "euroSciVoc.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      44
+    ],
+    "webLink.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      44
+    ],
+    "legalBasis.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      44
+    ],
+    "project.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      44
+    ],
+    "topics.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      46
+    ],
+    "webItem.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      46
+    ],
+    "documentation.zip": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      46
+    ],
+    "policyPriorities.csv": [
+      2026,
+      10,
+      5,
+      19,
+      41,
+      46
+    ]
+  },
+  "csv_sha256": {
+    "project.csv": "fe543fc78c1e87fef39f2d27872c0c932a3b590023a4e01eeea3e3566a4c5613",
+    "organization.csv": "687b277ba3ee508a6aee4ed88d8f66c87c7c4062b5fd2ead535f2b78c712d928",
+    "euroSciVoc.csv": "69e0c970b0e9de5ebd48dd1b26ced5487751702d49451fd83ed14526d2f61027",
+    "topics.csv": "e363c1a45472e64b4d9f0a66c6ec2b63fcca6702a2fc8f6e3cc4bd5a667542c9",
+    "legalBasis.csv": "626e6e3d00e6a9852863b3379418eb26835d25ca68afcf019aa2fea11f813d85"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "unique_project_ids": true,
+    "no_euratom_in_primary_cohort": true,
+    "primary_year_window": true,
+    "family_coverage_totals": true,
+    "domain_mass_one_per_classified_project": true,
+    "field_mass_one_per_classified_project": true,
+    "unclassified_theme_rows_are_all_missing": true,
+    "all_overlap_estimates_in_unit_interval": true,
+    "within_context_not_above_pooled_overlap": true,
+    "positive_beneficiary_counts_where_observed": true,
+    "random_allocation_replicates": true
+  },
+  "all_passed": true,
+  "cohort_n": 17809,
+  "classified_n": 14804,
+  "second_level_categories_including_unspecified_n": 46,
+  "specified_second_level_fields_n": 41,
+  "unspecified_second_level_categories_n": 5,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}
